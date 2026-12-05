@@ -4,7 +4,7 @@ r = E.append
 
 # ——— painter: drawing & painting ———
 r(("buns_window", "painter", "2-5", 15, 2, 0, 1, "hr", "paper crayons", "pencils markers", "hands color imagine", "sign",
-   "Рисуем булки", "У пекарши Плюшки совсем пустая витрина. Нарисуешь булки и пироги, чтобы все видели, что там пекут?",
+   "Рисуем булки", "У Плюшки в пекарне совсем пустая витрина. Нарисуешь булки и пироги, чтобы все видели, что там пекут?",
    "Положите лист и мелки|Нарисуйте сами одну круглую булку для примера|Предложите нарисовать ещё: длинный батон, бублик с дыркой, пирог|Спросите, какая булка самая вкусная", "Малышам хватит каракуль – назовите их булками вслух, это и есть игра.",
    "Drawing buns", "Bun the baker's shop window is completely bare. Could you draw some buns and pies so everyone knows what she bakes?",
    "Put out paper and crayons|Draw one round bun yourself as an example|Suggest more: a long loaf, a ring, a pie|Ask which bun is the tastiest", "For little ones scribbles are fine – call them buns out loud, that's the game."))
@@ -118,7 +118,7 @@ r(("torn_paper_quilt", "tailor", "2-5", 15, 2, 0, 1, "h", "color_paper glue_stic
    "Paper quilt", "It's cold in town in winter. Could you make a patchwork quilt out of paper?",
    "Show how to tear paper into bits|Spread glue on a sheet|Let the child press the bits down anywhere", "Tearing paper is great finger work. No scissors needed."))
 r(("pasta_necklace", "tailor", "3-6", 20, 2, 0, 0, "h", "pasta yarn", "food_color", "hands count color", "toy",
-   "Бусы из макарон", "Пекарша Плюшка идёт на праздник и мечтает о бусах. Нанижешь?",
+   "Бусы из макарон", "Плюшка из пекарни идёт на праздник и мечтает о бусах. Нанижешь?",
    "Обмотайте кончик нитки скотчем – будет иголка|Завяжите узел на другом конце|Нанизывайте макароны-трубочки, считайте вслух", "Макароны можно заранее покрасить пищевым красителем в пакете.",
    "Pasta necklace", "Bun the baker is off to a party and dreams of a necklace. Will you thread one?",
    "Wrap the end of the yarn in tape – that's the needle|Knot the other end|Thread tube pasta, counting out loud", "Colour the pasta in a bag with food colouring beforehand."))
