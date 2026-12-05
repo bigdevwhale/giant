@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Великан</string>
+    <string name="shortcut_note">Записка из города</string>
+    <string name="channel_play">Занятие</string>
+    <string name="channel_notes">Записки из города</string>
+</resources>

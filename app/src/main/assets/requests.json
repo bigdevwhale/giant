@@ -1,0 +1,5481 @@
+[
+{
+"id": "buns_window",
+"folk": "painter",
+"age": [
+2,
+5
+],
+"min": 15,
+"prep": 2,
+"mess": 0,
+"energy": 1,
+"place": [
+"home",
+"road"
+],
+"needs": [
+"paper",
+"crayons"
+],
+"extra": [
+"pencils",
+"markers"
+],
+"skills": [
+"hands",
+"color",
+"imagine"
+],
+"becomes": "sign",
+"ru": {
+"title": "Рисуем булки",
+"ask": "У пекарши Плюшки совсем пустая витрина. Нарисуешь булки и пироги, чтобы все видели, что там пекут?",
+"steps": [
+"Положите лист и мелки",
+"Нарисуйте сами одну круглую булку для примера",
+"Предложите нарисовать ещё: длинный батон, бублик с дыркой, пирог",
+"Спросите, какая булка самая вкусная"
+],
+"tip": "Малышам хватит каракуль – назовите их булками вслух, это и есть игра."
+},
+"en": {
+"title": "Drawing buns",
+"ask": "Bun the baker's shop window is completely bare. Could you draw some buns and pies so everyone knows what she bakes?",
+"steps": [
+"Put out paper and crayons",
+"Draw one round bun yourself as an example",
+"Suggest more: a long loaf, a ring, a pie",
+"Ask which bun is the tastiest"
+],
+"tip": "For little ones scribbles are fine – call them buns out loud, that's the game."
+}
+},
+{
+"id": "rain_dots",
+"folk": "painter",
+"age": [
+1,
+4
+],
+"min": 10,
+"prep": 2,
+"mess": 1,
+"energy": 0,
+"place": [
+"home"
+],
+"needs": [
+"paper",
+"finger_paint"
+],
+"extra": [],
+"skills": [
+"hands",
+"senses",
+"color"
+],
+"becomes": "mural",
+"ru": {
+"title": "Пальчиковый дождик",
+"ask": "У нас в городе засуха, цветы совсем поникли. Нарисуешь пальчиками дождик?",
+"steps": [
+"Капните на тарелку синюю краску",
+"Покажите, как ставить точки пальцем сверху вниз",
+"Нарисуйте внизу цветок – пусть дождь его поливает"
+],
+"tip": "Подложите клеёнку и сразу держите влажную салфетку под рукой."
+},
+"en": {
+"title": "Finger rain",
+"ask": "We have a drought in town and the flowers are drooping. Could you paint some rain with your fingers?",
+"steps": [
+"Put a blob of blue paint on a plate",
+"Show how to dab dots with a finger, top to bottom",
+"Draw a flower at the bottom for the rain to water"
+],
+"tip": "Lay down an oilcloth and keep a wet wipe at hand."
+}
+},
+{
+"id": "sun_portrait",
+"folk": "painter",
+"age": [
+2,
+6
+],
+"min": 15,
+"prep": 3,
+"mess": 1,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"paper",
+"gouache",
+"brushes"
+],
+"extra": [],
+"skills": [
+"hands",
+"color"
+],
+"becomes": "mural",
+"ru": {
+"title": "Солнце для города",
+"ask": "Под кроватью темновато. Нарисуешь нам большое солнце, мы повесим его над площадью?",
+"steps": [
+"Налейте немного жёлтой и оранжевой гуаши",
+"Нарисуйте вместе большой круг",
+"Пусть ребёнок дорисует лучи – короткие, длинные, волнистые"
+],
+"tip": "Старшим предложите нарисовать солнцу настроение: весёлое, сонное, удивлённое."
+},
+"en": {
+"title": "A sun for town",
+"ask": "It's rather dark under the bed. Could you paint us a big sun to hang over the square?",
+"steps": [
+"Pour a little yellow and orange paint",
+"Paint a big circle together",
+"Let the child add rays – short, long, wavy"
+],
+"tip": "Older ones can give the sun a mood: happy, sleepy, surprised."
+}
+},
+{
+"id": "sponge_flowers",
+"folk": "painter",
+"age": [
+1,
+5
+],
+"min": 15,
+"prep": 5,
+"mess": 1,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"paper",
+"gouache",
+"sponge"
+],
+"extra": [],
+"skills": [
+"hands",
+"color",
+"senses"
+],
+"becomes": "garden",
+"ru": {
+"title": "Цветы губкой",
+"ask": "Садовник Росток уехал, а клумбы пустые. Напечатаешь цветы губкой?",
+"steps": [
+"Разрежьте губку на кусочки",
+"Налейте краску на тарелки, по одному цвету",
+"Покажите, как прижать губку к листу и поднять",
+"Дорисуйте стебли фломастером"
+],
+"tip": "Если губок нет, подойдут пробки, половинка яблока или вилка."
+},
+"en": {
+"title": "Sponge flowers",
+"ask": "Sprout the gardener is away and the flower beds are empty. Could you print some flowers with a sponge?",
+"steps": [
+"Cut a sponge into pieces",
+"Pour paint on plates, one colour each",
+"Show how to press the sponge and lift it",
+"Add stems with a felt-tip"
+],
+"tip": "No sponge? Corks, half an apple or a fork work too."
+}
+},
+{
+"id": "night_sky",
+"folk": "painter",
+"age": [
+3,
+6
+],
+"min": 20,
+"prep": 3,
+"mess": 1,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"paper",
+"crayons",
+"watercolor",
+"brushes"
+],
+"extra": [],
+"skills": [
+"hands",
+"color",
+"imagine"
+],
+"becomes": "lamp",
+"ru": {
+"title": "Ночное небо",
+"ask": "Фонарщик Фитиль хочет повесить картину ночного неба в своей башне. Поможешь?",
+"steps": [
+"Нарисуйте восковыми мелками звёзды и луну – жёлтым и белым, сильно нажимая",
+"Закрасьте весь лист тёмно-синей акварелью",
+"Смотрите, как звёзды проступают сквозь краску"
+],
+"tip": "Белый мелок на белом листе не видно – вот и чудо, когда появится."
+},
+"en": {
+"title": "Night sky",
+"ask": "Wick the lamplighter wants a picture of the night sky for his tower. Will you help?",
+"steps": [
+"Draw stars and a moon with yellow and white crayons, pressing hard",
+"Paint the whole sheet dark blue",
+"Watch the stars shine through"
+],
+"tip": "White crayon on white paper is invisible – that's the magic when it appears."
+}
+},
+{
+"id": "rainbow_bridge",
+"folk": "painter",
+"age": [
+2,
+5
+],
+"min": 15,
+"prep": 2,
+"mess": 0,
+"energy": 1,
+"place": [
+"home",
+"road"
+],
+"needs": [
+"paper",
+"markers"
+],
+"extra": [
+"pencils",
+"crayons"
+],
+"skills": [
+"color",
+"count"
+],
+"becomes": "bridge",
+"ru": {
+"title": "Радужный мост",
+"ask": "Ручей разлился, и нам не перейти на ту сторону. Нарисуешь радугу – по ней и пойдём?",
+"steps": [
+"Нарисуйте первую дугу сами",
+"Пусть ребёнок выбирает следующий цвет и ведёт дугу рядом",
+"Считайте полоски вслух"
+],
+"tip": "Порядок цветов не важен – у нас в городе радуга какая хочет."
+},
+"en": {
+"title": "Rainbow bridge",
+"ask": "The stream has flooded and we can't get across. Draw a rainbow and we'll walk over it!",
+"steps": [
+"Draw the first arch yourself",
+"Let the child pick the next colour and draw beside it",
+"Count the stripes out loud"
+],
+"tip": "Colour order doesn't matter – our town's rainbow does as it likes."
+}
+},
+{
+"id": "handprint_tree",
+"folk": "painter",
+"age": [
+1,
+4
+],
+"min": 15,
+"prep": 3,
+"mess": 2,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"paper",
+"gouache"
+],
+"extra": [
+"brushes"
+],
+"skills": [
+"senses",
+"color",
+"hands"
+],
+"becomes": "garden",
+"ru": {
+"title": "Дерево из ладошек",
+"ask": "Нам нужно дерево для тени на площади. Самое быстрое – вырастить его из твоих ладошек!",
+"steps": [
+"Нарисуйте коричневый ствол",
+"Намажьте ладошку зелёной краской кисточкой",
+"Пусть ребёнок прижмёт ладонь над стволом – раз, другой, третий"
+],
+"tip": "Сразу ведите мыть руки, пока краска не разошлась по квартире."
+},
+"en": {
+"title": "Handprint tree",
+"ask": "We need a shady tree on the square. The fastest way is to grow it from your handprints!",
+"steps": [
+"Draw a brown trunk",
+"Brush green paint onto a palm",
+"Let the child press it above the trunk, again and again"
+],
+"tip": "Head straight to the sink before the paint travels round the house."
+}
+},
+{
+"id": "portrait_folk",
+"folk": "painter",
+"age": [
+3,
+6
+],
+"min": 15,
+"prep": 1,
+"mess": 0,
+"energy": 1,
+"place": [
+"home",
+"road"
+],
+"needs": [
+"paper",
+"pencils"
+],
+"extra": [
+"markers"
+],
+"skills": [
+"imagine",
+"speech",
+"hands"
+],
+"becomes": "portrait",
+"ru": {
+"title": "Портрет соседа",
+"ask": "Я устраиваю выставку портретов. Нарисуешь кого-нибудь из нашего города?",
+"steps": [
+"Выберите вместе, кого рисовать: маму, папу, кота или жителя города",
+"Нарисуйте круг – голова, дальше пусть ребёнок решает",
+"Подпишите имя героя"
+],
+"tip": "Спросите, что герой любит, и дорисуйте это рядом."
+},
+"en": {
+"title": "A portrait",
+"ask": "I'm putting on a portrait show. Could you draw someone from our town?",
+"steps": [
+"Choose together who to draw: mum, dad, the cat or a townsperson",
+"Draw a circle for the head, let the child go on",
+"Write the name underneath"
+],
+"tip": "Ask what they like and draw it beside them."
+}
+},
+{
+"id": "blot_monster",
+"folk": "painter",
+"age": [
+3,
+6
+],
+"min": 15,
+"prep": 2,
+"mess": 1,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"paper",
+"gouache"
+],
+"extra": [
+"markers"
+],
+"skills": [
+"imagine",
+"color"
+],
+"becomes": "portrait",
+"ru": {
+"title": "Кляксы-чудики",
+"ask": "В город прилетели странные гости – кляксы! Помоги разглядеть, кто они такие.",
+"steps": [
+"Капните краску на половину листа",
+"Сложите лист пополам и прогладьте ладонью",
+"Разверните, посмотрите, на кого похоже",
+"Дорисуйте глаза и ножки фломастером"
+],
+"tip": "Придумайте каждому чудику имя."
+},
+"en": {
+"title": "Blot creatures",
+"ask": "Strange guests flew into town – blots! Help us see who they are.",
+"steps": [
+"Drop paint on half a sheet",
+"Fold it in half and press flat",
+"Open and see what it looks like",
+"Add eyes and legs with a felt-tip"
+],
+"tip": "Give each creature a name."
+}
+},
+{
+"id": "chalk_town",
+"folk": "painter",
+"age": [
+2,
+6
+],
+"min": 20,
+"prep": 0,
+"mess": 1,
+"energy": 2,
+"place": [
+"out"
+],
+"needs": [
+"chalk"
+],
+"extra": [],
+"skills": [
+"hands",
+"imagine",
+"body"
+],
+"becomes": "road",
+"ru": {
+"title": "Город на асфальте",
+"ask": "Хотим посмотреть, какой город построил бы великан. Нарисуешь мелом на улице?",
+"steps": [
+"Нарисуйте дорогу и пару домиков",
+"Пусть ребёнок дорисует свои: магазин, речку, мост",
+"Пройдитесь по дорогам ногами, как машинки"
+],
+"tip": "Возьмите мелкую игрушечную машинку – по меловой дороге её интересно катать."
+},
+"en": {
+"title": "Chalk town",
+"ask": "We'd love to see what town a giant would build. Draw one in chalk outside?",
+"steps": [
+"Draw a road and a couple of houses",
+"Let the child add their own: a shop, a river, a bridge",
+"Walk the roads like cars"
+],
+"tip": "Bring a toy car – it's fun to drive it along chalk roads."
+}
+},
+{
+"id": "car_doodle",
+"folk": "painter",
+"age": [
+2,
+6
+],
+"min": 10,
+"prep": 0,
+"mess": 0,
+"energy": 0,
+"place": [
+"road"
+],
+"needs": [
+"paper",
+"pencils"
+],
+"extra": [],
+"skills": [
+"hands",
+"imagine"
+],
+"becomes": "sign",
+"ru": {
+"title": "Дорисуй каракулю",
+"ask": "Почтальон уронил письмо, и все буквы перепутались в каракули. Превратишь их во что-нибудь?",
+"steps": [
+"Нарисуйте случайную закорючку",
+"Попросите ребёнка превратить её в зверя, дом или машину",
+"Поменяйтесь: теперь закорючку рисует он"
+],
+"tip": "Отлично работает в очереди и в кафе – нужен только листок."
+},
+"en": {
+"title": "Finish the squiggle",
+"ask": "The postman dropped a letter and the letters turned to squiggles. Can you turn them into something?",
+"steps": [
+"Draw a random squiggle",
+"Ask the child to turn it into an animal, a house or a car",
+"Swap: now the child draws the squiggle"
+],
+"tip": "Great in a queue or a café – you only need a scrap of paper."
+}
+},
+{
+"id": "color_post",
+"folk": "postman",
+"age": [
+2,
+6
+],
+"min": 15,
+"prep": 1,
+"mess": 0,
+"energy": 0,
+"place": [
+"home",
+"road"
+],
+"needs": [
+"coloring",
+"pencils"
+],
+"extra": [
+"crayons"
+],
+"skills": [
+"hands",
+"color"
+],
+"becomes": "letter",
+"ru": {
+"title": "Раскраска для почты",
+"ask": "Мне нужны открытки, а все чёрно-белые! Раскрасишь одну?",
+"steps": [
+"Дайте раскраску и карандаши",
+"Сядьте рядом и раскрасьте свою картинку",
+"Хвалите выбор цветов, а не аккуратность"
+],
+"tip": "Если устали, можно лежать рядом и только подсказывать цвета."
+},
+"en": {
+"title": "Colour a postcard",
+"ask": "I need postcards, but they're all black and white! Could you colour one?",
+"steps": [
+"Hand over a colouring page and pencils",
+"Sit next to them and colour your own",
+"Praise the colours, not the neatness"
+],
+"tip": "If you're tired, lie nearby and just suggest colours."
+}
+},
+{
+"id": "sticker_street",
+"folk": "postman",
+"age": [
+1,
+4
+],
+"min": 10,
+"prep": 1,
+"mess": 0,
+"energy": 0,
+"place": [
+"home",
+"road"
+],
+"needs": [
+"stickers",
+"paper"
+],
+"extra": [],
+"skills": [
+"hands",
+"speech"
+],
+"becomes": "map",
+"ru": {
+"title": "Улица из наклеек",
+"ask": "Я развожу письма, а адресов не знаю. Наклеишь, кто где живёт?",
+"steps": [
+"Нарисуйте длинную дорогу через лист",
+"Дайте наклейки и попросите разложить их вдоль дороги",
+"Спрашивайте: кто тут живёт? а куда он идёт?"
+],
+"tip": "Для самых маленьких отклейте у наклеек уголок – так им легче."
+},
+"en": {
+"title": "Sticker street",
+"ask": "I deliver letters but don't know the addresses. Could you stick down who lives where?",
+"steps": [
+"Draw a long road across the sheet",
+"Hand over stickers and ask to place them along the road",
+"Ask: who lives here? where are they going?"
+],
+"tip": "For the littlest, peel back a corner of each sticker first."
+}
+},
+{
+"id": "letter_granny",
+"folk": "postman",
+"age": [
+2,
+6
+],
+"min": 15,
+"prep": 1,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"paper",
+"markers"
+],
+"extra": [
+"stickers"
+],
+"skills": [
+"speech",
+"hands"
+],
+"becomes": "letter",
+"ru": {
+"title": "Письмо бабушке",
+"ask": "У меня в сумке пусто, а так хочется отнести кому-нибудь настоящее письмо!",
+"steps": [
+"Спросите, кому написать: бабушке, другу, коту",
+"Пусть ребёнок нарисует письмо, а вы запишите его слова",
+"Сложите и отправьте – по почте или фото в мессенджер"
+],
+"tip": "Запишите слова дословно, со всеми смешными оборотами. Это потом самое ценное."
+},
+"en": {
+"title": "A letter to granny",
+"ask": "My bag is empty and I'd love to deliver a real letter to someone!",
+"steps": [
+"Ask who to write to: granny, a friend, the cat",
+"Let the child draw it while you write down their words",
+"Fold it and send – by post or a photo in a chat"
+],
+"tip": "Write their words exactly, funny bits included. That's what you'll treasure later."
+}
+},
+{
+"id": "dot_stickers",
+"folk": "postman",
+"age": [
+1,
+3
+],
+"min": 10,
+"prep": 2,
+"mess": 0,
+"energy": 0,
+"place": [
+"home",
+"road"
+],
+"needs": [
+"stickers",
+"paper"
+],
+"extra": [
+"markers"
+],
+"skills": [
+"hands",
+"count",
+"color"
+],
+"becomes": "letter",
+"ru": {
+"title": "Наклейки по кружочкам",
+"ask": "Я рассыпал марки! Поможешь положить каждую на свой кружок?",
+"steps": [
+"Нарисуйте фломастером кружки размером с наклейку",
+"Дайте круглые наклейки",
+"Пусть ребёнок закрывает кружки, а вы считаете вслух"
+],
+"tip": "Нарисуйте кружки цветами наклеек – получится игра на цвета."
+},
+"en": {
+"title": "Dot stickers",
+"ask": "I spilled my stamps! Will you put each one on its circle?",
+"steps": [
+"Draw circles the size of the stickers",
+"Hand over round stickers",
+"Let the child cover the circles while you count"
+],
+"tip": "Draw the circles in the sticker colours for a colour game."
+}
+},
+{
+"id": "trace_roads",
+"folk": "postman",
+"age": [
+3,
+6
+],
+"min": 10,
+"prep": 3,
+"mess": 0,
+"energy": 0,
+"place": [
+"home",
+"road"
+],
+"needs": [
+"paper",
+"markers"
+],
+"extra": [],
+"skills": [
+"hands"
+],
+"becomes": "road",
+"ru": {
+"title": "Дорожки почтальона",
+"ask": "Мне нужно развезти письма по домам, но я всё время сбиваюсь с дороги. Проведёшь меня?",
+"steps": [
+"Нарисуйте слева почтальона, справа домики",
+"Соедините их пунктиром: прямым, волнистым, зигзагом",
+"Пусть ребёнок обведёт дорожки карандашом"
+],
+"tip": "Положите лист в прозрачный файл – маркером можно рисовать снова и снова."
+},
+"en": {
+"title": "Postman paths",
+"ask": "I have letters to deliver but I keep losing my way. Will you guide me?",
+"steps": [
+"Draw the postman on the left and houses on the right",
+"Join them with dotted lines: straight, wavy, zigzag",
+"Let the child trace the paths"
+],
+"tip": "Put the sheet in a clear sleeve to draw again and again."
+}
+},
+{
+"id": "mail_box",
+"folk": "postman",
+"age": [
+2,
+5
+],
+"min": 15,
+"prep": 5,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"box",
+"scissors"
+],
+"extra": [
+"paper",
+"markers"
+],
+"skills": [
+"hands",
+"imagine",
+"speech"
+],
+"becomes": "toy",
+"ru": {
+"title": "Почтовый ящик",
+"ask": "Для почты нужен ящик! Сделаешь, а потом поиграем в почту?",
+"steps": [
+"Вырежьте в коробке прорезь",
+"Пусть ребёнок разрисует ящик",
+"Нарисуйте маленькие «письма» и бросайте их в щель по очереди"
+],
+"tip": "Опускать открытки в щель – отличная тренировка для рук у малышей."
+},
+"en": {
+"title": "A post box",
+"ask": "The post needs a box! Will you make one, and then we'll play post?",
+"steps": [
+"Cut a slot in a box",
+"Let the child decorate it",
+"Draw little 'letters' and post them in turn"
+],
+"tip": "Posting cards through a slot is great hand practice for toddlers."
+}
+},
+{
+"id": "color_by_shape",
+"folk": "postman",
+"age": [
+4,
+6
+],
+"min": 15,
+"prep": 5,
+"mess": 0,
+"energy": 0,
+"place": [
+"home",
+"road"
+],
+"needs": [
+"paper",
+"pencils"
+],
+"extra": [],
+"skills": [
+"color",
+"count"
+],
+"becomes": "map",
+"ru": {
+"title": "Раскраска по значкам",
+"ask": "Карта города совсем выцвела. Раскрасишь её по значкам?",
+"steps": [
+"Нарисуйте простую картинку, поделите на части",
+"В каждой части поставьте значок: кружок, звёздочку, черту",
+"Внизу напишите: кружок – синий, звезда – жёлтая"
+],
+"tip": "Начните с двух-трёх значков, потом можно больше."
+},
+"en": {
+"title": "Colour by symbol",
+"ask": "The town map has faded. Could you colour it in by the symbols?",
+"steps": [
+"Draw a simple picture divided into parts",
+"Mark each part: a circle, a star, a line",
+"Write a key below: circle – blue, star – yellow"
+],
+"tip": "Start with two or three symbols, add more later."
+}
+},
+{
+"id": "stamps_marks",
+"folk": "postman",
+"age": [
+2,
+5
+],
+"min": 10,
+"prep": 1,
+"mess": 0,
+"energy": 0,
+"place": [
+"road"
+],
+"needs": [
+"stickers"
+],
+"extra": [
+"paper"
+],
+"skills": [
+"speech",
+"imagine"
+],
+"becomes": "letter",
+"ru": {
+"title": "Наклейки на маме",
+"ask": "Мне нужно спрятать марки, где их никто не найдёт. Может, на тебе или на маме?",
+"steps": [
+"Дайте наклейки",
+"Пусть ребёнок наклеивает их на вас и называет места: нос, локоть, коленка",
+"Потом ищите их по очереди с закрытыми глазами"
+],
+"tip": "Можно сидеть или лежать – играть будет ребёнок."
+},
+"en": {
+"title": "Stickers on mum",
+"ask": "I need to hide some stamps where no one will find them. On you, or on mum, perhaps?",
+"steps": [
+"Hand over stickers",
+"Let the child stick them on you, naming the places: nose, elbow, knee",
+"Then take turns finding them with eyes shut"
+],
+"tip": "You can sit or lie down – the child does the playing."
+}
+},
+{
+"id": "birthday_card",
+"folk": "postman",
+"age": [
+3,
+6
+],
+"min": 20,
+"prep": 3,
+"mess": 1,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"cardboard",
+"markers",
+"glue_stick"
+],
+"extra": [
+"color_paper",
+"stickers"
+],
+"skills": [
+"hands",
+"imagine"
+],
+"becomes": "letter",
+"ru": {
+"title": "Открытка другу",
+"ask": "У Комка завтра день рождения, а открытки нет! Сделаешь?",
+"steps": [
+"Сложите картон пополам",
+"Пусть ребёнок украсит обложку: рисунок, наклейки, бумажки",
+"Внутри запишите его пожелание"
+],
+"tip": "Такую открытку можно подарить и по-настоящему – бабушке или другу."
+},
+"en": {
+"title": "A card for a friend",
+"ask": "It's Lump's birthday tomorrow and there's no card! Will you make one?",
+"steps": [
+"Fold a piece of card in half",
+"Let the child decorate the front: a drawing, stickers, scraps",
+"Write their wish inside"
+],
+"tip": "You can give it for real – to granny or a friend."
+}
+},
+{
+"id": "find_draw",
+"folk": "postman",
+"age": [
+3,
+6
+],
+"min": 10,
+"prep": 0,
+"mess": 0,
+"energy": 0,
+"place": [
+"road"
+],
+"needs": [
+"paper",
+"pencils"
+],
+"extra": [],
+"skills": [
+"speech",
+"count"
+],
+"becomes": "letter",
+"ru": {
+"title": "Что я вижу",
+"ask": "Опиши мне, что ты видишь вокруг, а я отправлю это письмом в город!",
+"steps": [
+"Попросите назвать три вещи одного цвета вокруг",
+"Нарисуйте их вместе на листе",
+"Потом ищите что-то круглое, мягкое, высокое"
+],
+"tip": "Без бумаги тоже работает – просто вслух."
+},
+"en": {
+"title": "What I see",
+"ask": "Tell me what you see around you and I'll post it to town!",
+"steps": [
+"Ask for three things of one colour nearby",
+"Draw them together on the sheet",
+"Then hunt for something round, soft, tall"
+],
+"tip": "Works without paper too – just out loud."
+}
+},
+{
+"id": "torn_paper_quilt",
+"folk": "tailor",
+"age": [
+2,
+5
+],
+"min": 15,
+"prep": 2,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"color_paper",
+"glue_stick",
+"paper"
+],
+"extra": [],
+"skills": [
+"hands",
+"color",
+"senses"
+],
+"becomes": "mural",
+"ru": {
+"title": "Лоскутное одеяло",
+"ask": "Зимой у нас холодно. Сделаешь лоскутное одеяло из бумаги?",
+"steps": [
+"Покажите, как рвать бумагу на кусочки",
+"Намажьте лист клеем",
+"Пусть ребёнок прижимает кусочки ладошкой, где хочет"
+],
+"tip": "Рвать бумагу – отличная работа для пальцев. Ножницы не нужны."
+},
+"en": {
+"title": "Paper quilt",
+"ask": "It's cold in town in winter. Could you make a patchwork quilt out of paper?",
+"steps": [
+"Show how to tear paper into bits",
+"Spread glue on a sheet",
+"Let the child press the bits down anywhere"
+],
+"tip": "Tearing paper is great finger work. No scissors needed."
+}
+},
+{
+"id": "pasta_necklace",
+"folk": "tailor",
+"age": [
+3,
+6
+],
+"min": 20,
+"prep": 2,
+"mess": 0,
+"energy": 0,
+"place": [
+"home"
+],
+"needs": [
+"pasta",
+"yarn"
+],
+"extra": [
+"food_color"
+],
+"skills": [
+"hands",
+"count",
+"color"
+],
+"becomes": "toy",
+"ru": {
+"title": "Бусы из макарон",
+"ask": "Пекарша Плюшка идёт на праздник и мечтает о бусах. Нанижешь?",
+"steps": [
+"Обмотайте кончик нитки скотчем – будет иголка",
+"Завяжите узел на другом конце",
+"Нанизывайте макароны-трубочки, считайте вслух"
+],
+"tip": "Макароны можно заранее покрасить пищевым красителем в пакете."
+},
+"en": {
+"title": "Pasta necklace",
+"ask": "Bun the baker is off to a party and dreams of a necklace. Will you thread one?",
+"steps": [
+"Wrap the end of the yarn in tape – that's the needle",
+"Knot the other end",
+"Thread tube pasta, counting out loud"
+],
+"tip": "Colour the pasta in a bag with food colouring beforehand."
+}
+},
+{
+"id": "cotton_sheep",
+"folk": "tailor",
+"age": [
+2,
+5
+],
+"min": 15,
+"prep": 3,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"cotton",
+"pva",
+"paper"
+],
+"extra": [
+"markers"
+],
+"skills": [
+"senses",
+"hands"
+],
+"becomes": "statue",
+"ru": {
+"title": "Пушистая овечка",
+"ask": "Нам бы овечку на луг, но живая не помещается под кровать. Сделаешь пушистую?",
+"steps": [
+"Нарисуйте овал – туловище, и голову",
+"Намажьте туловище клеем",
+"Пусть ребёнок облепит его ватными шариками",
+"Дорисуйте ножки"
+],
+"tip": "Вату можно отрывать от диска маленькими кусочками – это тоже работа."
+},
+"en": {
+"title": "Fluffy sheep",
+"ask": "We'd love a sheep for the meadow, but a real one won't fit under the bed. Could you make a fluffy one?",
+"steps": [
+"Draw an oval body and a head",
+"Spread glue on the body",
+"Let the child cover it with cotton balls",
+"Add legs"
+],
+"tip": "Pulling bits off a cotton pad is good work too."
+}
+},
+{
+"id": "tape_rip",
+"folk": "tailor",
+"age": [
+1,
+3
+],
+"min": 10,
+"prep": 3,
+"mess": 0,
+"energy": 0,
+"place": [
+"home",
+"road"
+],
+"needs": [
+"tape"
+],
+"extra": [],
+"skills": [
+"hands",
+"senses"
+],
+"becomes": "toy",
+"ru": {
+"title": "Отклей полоски",
+"ask": "Ко мне в мастерскую принесли ткань, всю в полосках! Поможешь их отклеить?",
+"steps": [
+"Наклейте на стол или поднос полоски малярного скотча",
+"Подогните у каждой кончик",
+"Пусть малыш отклеивает и складывает в кучку"
+],
+"tip": "Наклейте полоски на игрушки – их можно «освобождать»."
+},
+"en": {
+"title": "Peel the strips",
+"ask": "Someone brought cloth to my shop covered in strips! Help me peel them off?",
+"steps": [
+"Stick strips of masking tape on a table or tray",
+"Fold back the end of each",
+"Let the toddler peel them into a pile"
+],
+"tip": "Tape toys down so they can be 'rescued'."
+}
+},
+{
+"id": "button_flower",
+"folk": "tailor",
+"age": [
+3,
+6
+],
+"min": 15,
+"prep": 2,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"buttons",
+"pva",
+"cardboard"
+],
+"extra": [
+"markers"
+],
+"skills": [
+"hands",
+"color",
+"count"
+],
+"becomes": "garden",
+"ru": {
+"title": "Цветы из пуговиц",
+"ask": "У меня целая коробка пуговиц, а клумба пустая. Посадишь пуговичные цветы?",
+"steps": [
+"Нарисуйте стебли на картоне",
+"Капните клей там, где будут цветы",
+"Пусть ребёнок выкладывает пуговицы: в середину одна, вокруг лепестки"
+],
+"tip": "Мелкие пуговицы – только под присмотром и для тех, кто уже не тянет всё в рот."
+},
+"en": {
+"title": "Button flowers",
+"ask": "I have a whole box of buttons and an empty flower bed. Will you plant button flowers?",
+"steps": [
+"Draw stems on cardboard",
+"Dot glue where the flowers go",
+"Let the child place buttons: one in the middle, petals round it"
+],
+"tip": "Small buttons only with supervision, for children who no longer mouth things."
+}
+},
+{
+"id": "paper_plate_fish",
+"folk": "tailor",
+"age": [
+3,
+6
+],
+"min": 20,
+"prep": 5,
+"mess": 1,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"plates",
+"scissors",
+"glue_stick",
+"color_paper"
+],
+"extra": [
+"markers"
+],
+"skills": [
+"hands",
+"color"
+],
+"becomes": "boat",
+"ru": {
+"title": "Рыбка из тарелки",
+"ask": "Лодочник Якорь грустит: в пруду ни одной рыбки. Сделаешь?",
+"steps": [
+"Вырежьте из тарелки треугольник – это рот, а сам кусок приклейте сзади хвостом",
+"Нарежьте цветную бумагу на кружочки-чешую",
+"Пусть ребёнок наклеит чешую и нарисует глаз"
+],
+"tip": "Старшие могут сами вырезать кружочки ножницами."
+},
+"en": {
+"title": "Paper-plate fish",
+"ask": "Anchor the boatman is sad: there's not a single fish in the pond. Will you make one?",
+"steps": [
+"Cut a triangle from a plate for the mouth and glue that piece on the back as a tail",
+"Cut coloured paper into scales",
+"Let the child glue on the scales and draw an eye"
+],
+"tip": "Older ones can cut the scales themselves."
+}
+},
+{
+"id": "lacing_card",
+"folk": "tailor",
+"age": [
+3,
+6
+],
+"min": 15,
+"prep": 5,
+"mess": 0,
+"energy": 0,
+"place": [
+"home",
+"road"
+],
+"needs": [
+"cardboard",
+"yarn"
+],
+"extra": [
+"tape"
+],
+"skills": [
+"hands"
+],
+"becomes": "toy",
+"ru": {
+"title": "Шнуровка",
+"ask": "Я учу подмастерьев шить. Покажешь им, как это делается?",
+"steps": [
+"Нарисуйте на картоне простую фигуру и проткните по контуру дырочки",
+"Обмотайте кончик нитки скотчем",
+"Пусть ребёнок продевает нитку в дырочки как угодно"
+],
+"tip": "Не поправляйте путаницу – шить «неправильно» тоже полезно."
+},
+"en": {
+"title": "Lacing card",
+"ask": "I'm teaching my apprentices to sew. Will you show them how?",
+"steps": [
+"Draw a simple shape on cardboard and punch holes round it",
+"Wrap the yarn end in tape",
+"Let the child lace it any way they like"
+],
+"tip": "Don't fix the tangles – 'wrong' sewing is useful too."
+}
+},
+{
+"id": "collage_animal",
+"folk": "tailor",
+"age": [
+4,
+6
+],
+"min": 20,
+"prep": 3,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"color_paper",
+"scissors",
+"glue_stick",
+"paper"
+],
+"extra": [],
+"skills": [
+"hands",
+"imagine",
+"color"
+],
+"becomes": "portrait",
+"ru": {
+"title": "Зверь из кусочков",
+"ask": "В город приехал зверинец, но звери разбежались! Склеишь хотя бы одного?",
+"steps": [
+"Нарежьте вместе цветную бумагу на полоски и треугольники",
+"Пусть ребёнок соберёт из них зверя на листе",
+"Приклейте и дорисуйте глаза"
+],
+"tip": "Придумайте зверю имя и что он ест."
+},
+"en": {
+"title": "Cut-paper animal",
+"ask": "A menagerie came to town but the animals ran off! Could you glue together at least one?",
+"steps": [
+"Cut coloured paper into strips and triangles together",
+"Let the child build an animal on the sheet",
+"Glue it down and add eyes"
+],
+"tip": "Give the animal a name and decide what it eats."
+}
+},
+{
+"id": "pompom_snow",
+"folk": "tailor",
+"age": [
+1,
+3
+],
+"min": 10,
+"prep": 1,
+"mess": 0,
+"energy": 0,
+"place": [
+"home"
+],
+"needs": [
+"pompoms"
+],
+"extra": [],
+"skills": [
+"hands",
+"senses",
+"count",
+"color"
+],
+"becomes": "toy",
+"ru": {
+"title": "Помпоны по стаканчикам",
+"ask": "У меня рассыпались клубочки разных цветов! Разложишь по корзинкам?",
+"steps": [
+"Поставьте 2–3 стаканчика или миски",
+"Высыпьте помпоны",
+"Попросите разложить по цветам, можно руками или ложкой"
+],
+"tip": "Помпоны маленькие – играйте, только когда вы рядом."
+},
+"en": {
+"title": "Pompom sorting",
+"ask": "My little balls of wool got all mixed up! Will you sort them into baskets?",
+"steps": [
+"Set out 2–3 cups or bowls",
+"Tip out the pompoms",
+"Ask to sort by colour, by hand or with a spoon"
+],
+"tip": "Pompoms are small – play only with you right there."
+}
+},
+{
+"id": "foil_crown",
+"folk": "tailor",
+"age": [
+3,
+6
+],
+"min": 15,
+"prep": 3,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"cardboard",
+"foil",
+"tape"
+],
+"extra": [
+"stickers"
+],
+"skills": [
+"hands",
+"imagine"
+],
+"becomes": "show",
+"ru": {
+"title": "Корона для мэра",
+"ask": "Мэр Пуговкин потерял корону перед праздником! Сделаешь новую?",
+"steps": [
+"Вырежьте из картона полосу с зубцами по размеру головы",
+"Пусть ребёнок обернёт её фольгой и украсит",
+"Скрепите скотчем и устройте коронацию"
+],
+"tip": "Корону потом можно носить самому – великану тоже положено."
+},
+"en": {
+"title": "A crown for the mayor",
+"ask": "Mayor Button lost his crown right before the festival! Will you make a new one?",
+"steps": [
+"Cut a zigzag strip of cardboard to fit a head",
+"Let the child wrap it in foil and decorate",
+"Tape it closed and hold a coronation"
+],
+"tip": "The giant can wear it afterwards too."
+}
+},
+{
+"id": "snails",
+"folk": "potter",
+"age": [
+2,
+5
+],
+"min": 15,
+"prep": 1,
+"mess": 0,
+"energy": 1,
+"place": [
+"home",
+"road"
+],
+"needs": [
+"plasticine"
+],
+"extra": [],
+"skills": [
+"hands",
+"imagine"
+],
+"becomes": "statue",
+"ru": {
+"title": "Улитки для сада",
+"ask": "В саду у Ростка завелись улитки, но такие тихие, что их никто не видел. Слепишь парочку?",
+"steps": [
+"Покажите, как скатать колбаску",
+"Скрутите её спиралью – это домик",
+"Добавьте ещё одну колбаску – тело с рожками"
+],
+"tip": "Малыши могут просто катать колбаски, а вы сворачивайте."
+},
+"en": {
+"title": "Garden snails",
+"ask": "Snails have moved into Sprout's garden, but they're so quiet no one's seen them. Could you make a couple?",
+"steps": [
+"Show how to roll a sausage",
+"Coil it into a spiral – the shell",
+"Add another sausage for the body with horns"
+],
+"tip": "Little ones can just roll sausages while you coil them."
+}
+},
+{
+"id": "dough_cookies",
+"folk": "potter",
+"age": [
+1,
+4
+],
+"min": 15,
+"prep": 2,
+"mess": 1,
+"energy": 0,
+"place": [
+"home"
+],
+"needs": [
+"playdough"
+],
+"extra": [],
+"skills": [
+"hands",
+"senses"
+],
+"becomes": "cake",
+"ru": {
+"title": "Печенье из теста",
+"ask": "Плюшка заболела, а покупатели ждут печенье. Испечёшь из теста для лепки?",
+"steps": [
+"Дайте тесто, скалку или бутылку",
+"Пусть ребёнок раскатает лепёшку и вырезает формочкой или стаканом",
+"Разложите «печенье» на тарелке и угощайте игрушки"
+],
+"tip": "Нет формочек – подойдут крышки, стаканчик и пальцы."
+},
+"en": {
+"title": "Dough cookies",
+"ask": "Bun is ill and customers are waiting for cookies. Will you bake some from play dough?",
+"steps": [
+"Hand over dough and a rolling pin or a bottle",
+"Let the child roll it flat and cut with a cutter or a cup",
+"Lay the 'cookies' on a plate and serve the toys"
+],
+"tip": "No cutters – lids, a cup and fingers do."
+}
+},
+{
+"id": "hedgehog",
+"folk": "potter",
+"age": [
+2,
+5
+],
+"min": 15,
+"prep": 2,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"plasticine",
+"pasta"
+],
+"extra": [],
+"skills": [
+"hands",
+"senses"
+],
+"becomes": "statue",
+"ru": {
+"title": "Ёжик с иголками",
+"ask": "Ночью кто-то шуршит под кроватью. Наверное, ёжик! Слепишь его, чтобы мы не боялись?",
+"steps": [
+"Скатайте шар и вытяните носик",
+"Пусть ребёнок втыкает макаронины-иголки",
+"Сделайте глазки из маленьких шариков"
+],
+"tip": "Вместо макарон – спички без головок или зубочистки, если ребёнок постарше."
+},
+"en": {
+"title": "Prickly hedgehog",
+"ask": "Something rustles under the bed at night. A hedgehog, surely! Will you make one so we're not scared?",
+"steps": [
+"Roll a ball and pull out a nose",
+"Let the child poke in pasta spines",
+"Add eyes from tiny balls"
+],
+"tip": "Older ones can use toothpicks instead of pasta."
+}
+},
+{
+"id": "rainbow_balls",
+"folk": "potter",
+"age": [
+1,
+3
+],
+"min": 10,
+"prep": 1,
+"mess": 0,
+"energy": 0,
+"place": [
+"home",
+"road"
+],
+"needs": [
+"plasticine"
+],
+"extra": [],
+"skills": [
+"hands",
+"color",
+"count"
+],
+"becomes": "toy",
+"ru": {
+"title": "Горошины",
+"ask": "Мне для работы нужны маленькие горошинки, а пальцы у меня толстые. Наскатаешь?",
+"steps": [
+"Отщипните кусочек пластилина",
+"Покажите, как катать шарик между ладошками",
+"Складывайте горошины в крышечку и считайте"
+],
+"tip": "Твёрдый пластилин погрейте в руках или в тёплой воде в пакете."
+},
+"en": {
+"title": "Little peas",
+"ask": "I need tiny peas for my work but my fingers are too big. Could you roll some?",
+"steps": [
+"Pinch off a bit of clay",
+"Show how to roll a ball between the palms",
+"Put the peas in a lid and count them"
+],
+"tip": "Warm hard clay in your hands or a bag in warm water."
+}
+},
+{
+"id": "pizza",
+"folk": "potter",
+"age": [
+2,
+5
+],
+"min": 15,
+"prep": 2,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"playdough"
+],
+"extra": [
+"plasticine"
+],
+"skills": [
+"hands",
+"imagine",
+"speech"
+],
+"becomes": "cake",
+"ru": {
+"title": "Пицца для города",
+"ask": "Весь город проголодался! Приготовишь большую пиццу из теста?",
+"steps": [
+"Раскатайте лепёшку",
+"Пусть ребёнок сделает начинку: кружочки-колбаску, горошек, сыр-полоски",
+"Нарежьте пиццу пластиковым ножом и раздайте игрушкам"
+],
+"tip": "Спрашивайте, кому какой кусок – и сколько всего кусков получилось."
+},
+"en": {
+"title": "Pizza for town",
+"ask": "The whole town's hungry! Will you make a big pizza from dough?",
+"steps": [
+"Roll out a base",
+"Let the child make toppings: sausage circles, peas, cheese strips",
+"Cut it with a plastic knife and serve the toys"
+],
+"tip": "Ask who gets which slice and how many slices there are."
+}
+},
+{
+"id": "footprints",
+"folk": "potter",
+"age": [
+1,
+4
+],
+"min": 10,
+"prep": 1,
+"mess": 0,
+"energy": 0,
+"place": [
+"home"
+],
+"needs": [
+"playdough"
+],
+"extra": [],
+"skills": [
+"senses",
+"hands",
+"imagine"
+],
+"becomes": "road",
+"ru": {
+"title": "Следы на тесте",
+"ask": "По городу прошёл кто-то большой, а мы не поняли кто. Покажешь, какие бывают следы?",
+"steps": [
+"Раскатайте тесто толстым блином",
+"Шагайте игрушками по тесту и смотрите, какие остаются следы",
+"Отпечатайте пуговицу, вилку, крышку – угадывайте, что это"
+],
+"tip": "Можно лежать на диване и только угадывать."
+},
+"en": {
+"title": "Footprints in dough",
+"ask": "Someone big walked through town and we couldn't tell who. Will you show us what tracks look like?",
+"steps": [
+"Roll the dough into a thick pancake",
+"Walk toys across and look at the prints",
+"Press a button, a fork, a lid – guess what made them"
+],
+"tip": "You can lie on the sofa and just do the guessing."
+}
+},
+{
+"id": "clay_family",
+"folk": "potter",
+"age": [
+4,
+6
+],
+"min": 20,
+"prep": 1,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"plasticine"
+],
+"extra": [],
+"skills": [
+"hands",
+"imagine",
+"speech"
+],
+"becomes": "statue",
+"ru": {
+"title": "Скульптура семьи",
+"ask": "Я открываю музей, а залы пустые. Слепишь для него свою семью?",
+"steps": [
+"Покажите: голова – шарик, туловище – колбаска, руки и ноги – тонкие колбаски",
+"Пусть ребёнок слепит каждого члена семьи",
+"Устройте им фотосессию"
+],
+"tip": "Не бойтесь смешных пропорций – музей современный."
+},
+"en": {
+"title": "Family sculpture",
+"ask": "I'm opening a museum and the halls are empty. Will you sculpt your family for it?",
+"steps": [
+"Show: head – a ball, body – a sausage, arms and legs – thin sausages",
+"Let the child make each family member",
+"Give them a photo shoot"
+],
+"tip": "Funny proportions are fine – it's a modern museum."
+}
+},
+{
+"id": "worms_pasta",
+"folk": "potter",
+"age": [
+1,
+3
+],
+"min": 10,
+"prep": 1,
+"mess": 0,
+"energy": 0,
+"place": [
+"home"
+],
+"needs": [
+"playdough"
+],
+"extra": [],
+"skills": [
+"hands",
+"senses"
+],
+"becomes": "toy",
+"ru": {
+"title": "Червячки",
+"ask": "У Ростка в огороде не хватает червячков, а без них земля сухая. Наделаешь?",
+"steps": [
+"Дайте кусок теста",
+"Катайте червячков на столе ладошкой",
+"Сделайте длинного, короткого, толстого – сравните"
+],
+"tip": "Можно резать червячков пластиковым ножом – малышам это очень нравится."
+},
+"en": {
+"title": "Worms",
+"ask": "Sprout's veggie patch is short of worms and the soil's gone dry. Will you make some?",
+"steps": [
+"Hand over a lump of dough",
+"Roll worms on the table with a palm",
+"Make long, short, fat ones – compare"
+],
+"tip": "Toddlers love cutting the worms with a plastic knife."
+}
+},
+{
+"id": "dino_eggs",
+"folk": "potter",
+"age": [
+3,
+6
+],
+"min": 15,
+"prep": 3,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"plasticine"
+],
+"extra": [],
+"skills": [
+"hands",
+"imagine"
+],
+"becomes": "toy",
+"ru": {
+"title": "Яйца с сюрпризом",
+"ask": "Изобретатель Винтик нашёл странные яйца. Что внутри – никто не знает!",
+"steps": [
+"Спрячьте мелкие игрушки внутрь пластилиновых шаров",
+"Перемешайте яйца",
+"Пусть ребёнок разламывает и угадывает, кто вылупился"
+],
+"tip": "Потом поменяйтесь: ребёнок прячет, вы ищете."
+},
+"en": {
+"title": "Surprise eggs",
+"ask": "Cog the inventor found some odd eggs. Nobody knows what's inside!",
+"steps": [
+"Hide small toys inside clay balls",
+"Mix the eggs up",
+"Let the child break them open and guess who hatched"
+],
+"tip": "Then swap: the child hides, you find."
+}
+},
+{
+"id": "clay_road",
+"folk": "potter",
+"age": [
+2,
+5
+],
+"min": 10,
+"prep": 1,
+"mess": 0,
+"energy": 0,
+"place": [
+"road"
+],
+"needs": [
+"plasticine"
+],
+"extra": [],
+"skills": [
+"hands",
+"imagine"
+],
+"becomes": "road",
+"ru": {
+"title": "Пластилиновые буквы",
+"ask": "Почтальону нужны буквы для вывесок, а они все растерялись. Слепишь первую букву своего имени?",
+"steps": [
+"Скатайте длинные колбаски",
+"Выложите из них первую букву имени ребёнка",
+"Добавьте буквы мамы и папы"
+],
+"tip": "Малышам вместо букв – круг, палочка, змейка."
+},
+"en": {
+"title": "Clay letters",
+"ask": "The postman needs letters for signs and they've all gone missing. Can you make the first letter of your name?",
+"steps": [
+"Roll long sausages",
+"Shape the first letter of the child's name",
+"Add mum's and dad's letters"
+],
+"tip": "For toddlers: a circle, a stick, a snake instead."
+}
+},
+{
+"id": "salt_handprint",
+"folk": "potter",
+"age": [
+1,
+6
+],
+"min": 15,
+"prep": 10,
+"mess": 1,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"flour_salt"
+],
+"extra": [
+"gouache"
+],
+"skills": [
+"senses",
+"hands"
+],
+"becomes": "statue",
+"ru": {
+"title": "Отпечаток ладошки",
+"ask": "На площади есть Аллея великанов, но твоего отпечатка там ещё нет!",
+"steps": [
+"Смешайте стакан муки, полстакана соли и немного воды – получится тесто",
+"Раскатайте лепёшку толщиной с палец",
+"Пусть ребёнок прижмёт ладошку",
+"Высушите на батарее или в духовке на 100°"
+],
+"tip": "Через пару дней отпечаток можно раскрасить – хороший подарок бабушке."
+},
+"en": {
+"title": "Handprint keepsake",
+"ask": "There's a Giants' Walk on the square, but your print isn't there yet!",
+"steps": [
+"Mix a cup of flour, half a cup of salt and some water into dough",
+"Roll it a finger thick",
+"Let the child press a hand in",
+"Dry it on a radiator or in a 100°C oven"
+],
+"tip": "Paint it in a couple of days – a lovely present for granny."
+}
+},
+{
+"id": "tower_sky",
+"folk": "builder",
+"age": [
+1,
+5
+],
+"min": 10,
+"prep": 0,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"blocks"
+],
+"extra": [
+"duplo"
+],
+"skills": [
+"hands",
+"count",
+"body"
+],
+"becomes": "tower",
+"ru": {
+"title": "Башня до неба",
+"ask": "Мне нужна высокая-высокая башня, чтобы видеть весь город. Построишь?",
+"steps": [
+"Высыпьте кубики",
+"Стройте по очереди: кубик вы, кубик ребёнок",
+"Считайте этажи, а когда упадёт – радуйтесь вместе"
+],
+"tip": "Падение – главная часть игры. Пусть рушит сам."
+},
+"en": {
+"title": "Tower to the sky",
+"ask": "I need a tall, tall tower to see the whole town. Will you build one?",
+"steps": [
+"Tip out the blocks",
+"Take turns: one block you, one the child",
+"Count the floors and cheer when it falls"
+],
+"tip": "The crash is the best bit. Let them knock it down."
+}
+},
+{
+"id": "garage",
+"folk": "builder",
+"age": [
+2,
+5
+],
+"min": 20,
+"prep": 0,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"duplo"
+],
+"extra": [],
+"skills": [
+"hands",
+"imagine"
+],
+"becomes": "machine",
+"ru": {
+"title": "Гараж для машинок",
+"ask": "Машинки в городе ночуют прямо на улице. Построишь им гараж?",
+"steps": [
+"Достаньте конструктор и пару машинок",
+"Постройте вместе стены и крышу",
+"Загоняйте машинки и выгоняйте по очереди: кто первый на работу?"
+],
+"tip": "Добавьте ворота из одной детали – их интересно открывать."
+},
+"en": {
+"title": "A garage",
+"ask": "The town's cars sleep out in the street. Will you build them a garage?",
+"steps": [
+"Get out the bricks and a few cars",
+"Build walls and a roof together",
+"Drive the cars in and out in turn: who's off to work first?"
+],
+"tip": "Add a one-brick gate – it's fun to open."
+}
+},
+{
+"id": "bridge_pond",
+"folk": "builder",
+"age": [
+2,
+6
+],
+"min": 15,
+"prep": 1,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"blocks"
+],
+"extra": [
+"duplo"
+],
+"skills": [
+"hands",
+"count",
+"imagine"
+],
+"becomes": "bridge",
+"ru": {
+"title": "Мост через речку",
+"ask": "Через речку не пройти! Без моста я не довезу кирпичи. Построишь?",
+"steps": [
+"Положите на пол синее полотенце или шарф – это речка",
+"Постройте два столбика по берегам",
+"Положите сверху длинный кубик или книжку, проверьте машинкой"
+],
+"tip": "Сделайте речку шире – мост придётся придумывать."
+},
+"en": {
+"title": "A bridge",
+"ask": "No way across the river! I can't deliver bricks without a bridge. Will you build one?",
+"steps": [
+"Lay a blue towel or scarf on the floor for a river",
+"Build two pillars on the banks",
+"Put a long block or a book across and test it with a car"
+],
+"tip": "Widen the river and they'll have to invent a longer bridge."
+}
+},
+{
+"id": "color_tower",
+"folk": "builder",
+"age": [
+2,
+4
+],
+"min": 10,
+"prep": 0,
+"mess": 0,
+"energy": 0,
+"place": [
+"home"
+],
+"needs": [
+"duplo"
+],
+"extra": [],
+"skills": [
+"color",
+"count",
+"hands"
+],
+"becomes": "tower",
+"ru": {
+"title": "Башни по цветам",
+"ask": "Я перепутала все кирпичи! Разберёшь их по цветам?",
+"steps": [
+"Высыпьте детали",
+"Начните три башни: красную, синюю, жёлтую",
+"Пусть ребёнок достраивает каждую своим цветом"
+],
+"tip": "Можно сидеть рядом и только называть цвета."
+},
+"en": {
+"title": "Colour towers",
+"ask": "I've mixed up all my bricks! Will you sort them by colour?",
+"steps": [
+"Tip out the bricks",
+"Start three towers: red, blue, yellow",
+"Let the child add to each in its colour"
+],
+"tip": "You can sit nearby and just name the colours."
+}
+},
+{
+"id": "zoo",
+"folk": "builder",
+"age": [
+2,
+6
+],
+"min": 20,
+"prep": 0,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"blocks"
+],
+"extra": [
+"duplo"
+],
+"skills": [
+"imagine",
+"speech",
+"hands"
+],
+"becomes": "toy",
+"ru": {
+"title": "Зоопарк для игрушек",
+"ask": "Игрушечные звери разбежались по всему коврику! Построишь им зоопарк?",
+"steps": [
+"Соберите игрушечных зверей",
+"Постройте каждому вольер из кубиков",
+"Проведите экскурсию: кто что ест, кто как кричит"
+],
+"tip": "Голоса зверей можно изображать лёжа – тоже работает."
+},
+"en": {
+"title": "A toy zoo",
+"ask": "The toy animals ran all over the rug! Will you build them a zoo?",
+"steps": [
+"Gather the toy animals",
+"Build each one a pen from blocks",
+"Give a tour: who eats what, who makes what noise"
+],
+"tip": "Doing the animal noises lying down works too."
+}
+},
+{
+"id": "copy_build",
+"folk": "builder",
+"age": [
+3,
+6
+],
+"min": 15,
+"prep": 0,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"duplo"
+],
+"extra": [],
+"skills": [
+"count",
+"color",
+"hands"
+],
+"becomes": "machine",
+"ru": {
+"title": "Построй как у меня",
+"ask": "Мне нужно десять одинаковых домиков. Повторишь за мной?",
+"steps": [
+"Соберите простую фигуру из 3–4 деталей",
+"Пусть ребёнок соберёт такую же",
+"Поменяйтесь ролями: теперь вы повторяете за ним"
+],
+"tip": "Ошибайтесь иногда нарочно – пусть он вас поправляет."
+},
+"en": {
+"title": "Build like me",
+"ask": "I need ten identical houses. Can you copy mine?",
+"steps": [
+"Build a simple shape from 3–4 bricks",
+"Let the child build the same",
+"Swap roles: now you copy theirs"
+],
+"tip": "Make mistakes on purpose sometimes – let them correct you."
+}
+},
+{
+"id": "house_folk",
+"folk": "builder",
+"age": [
+3,
+6
+],
+"min": 20,
+"prep": 0,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"duplo"
+],
+"extra": [
+"blocks"
+],
+"skills": [
+"imagine",
+"hands",
+"speech"
+],
+"becomes": "tower",
+"ru": {
+"title": "Дом для нового жителя",
+"ask": "К нам в город кто-то переезжает, а дом ещё не готов! Построишь?",
+"steps": [
+"Решите, кто переезжает: игрушка, кукла, зверь",
+"Постройте дом с дверью и окном",
+"Заселите жильца и устройте новоселье"
+],
+"tip": "Спросите, что жильцу нужно в доме: кровать, кухня, бассейн?"
+},
+"en": {
+"title": "A house for a newcomer",
+"ask": "Someone is moving to town and the house isn't ready! Will you build it?",
+"steps": [
+"Decide who's moving in: a toy, a doll, an animal",
+"Build a house with a door and a window",
+"Move them in and throw a housewarming"
+],
+"tip": "Ask what they need: a bed, a kitchen, a pool?"
+}
+},
+{
+"id": "knock_bowling",
+"folk": "builder",
+"age": [
+1,
+5
+],
+"min": 10,
+"prep": 1,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"blocks"
+],
+"extra": [],
+"skills": [
+"body",
+"count"
+],
+"becomes": "show",
+"ru": {
+"title": "Кегли из кубиков",
+"ask": "Я строю башни, а проверить, крепкие ли, некому. Сбей их мячиком!",
+"steps": [
+"Поставьте 3–5 башенок из кубиков",
+"Отойдите на пару шагов",
+"Катите мячик и считайте, сколько упало"
+],
+"tip": "Пусть ребёнок сам и расставляет – это половина игры."
+},
+"en": {
+"title": "Block bowling",
+"ask": "I build towers but no one tests how sturdy they are. Knock them down with a ball!",
+"steps": [
+"Stand 3–5 little towers",
+"Step back a few paces",
+"Roll a ball and count how many fall"
+],
+"tip": "Let the child set them up – that's half the game."
+}
+},
+{
+"id": "tape_city",
+"folk": "builder",
+"age": [
+2,
+6
+],
+"min": 20,
+"prep": 5,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"tape",
+"blocks"
+],
+"extra": [],
+"skills": [
+"imagine",
+"body",
+"hands"
+],
+"becomes": "road",
+"ru": {
+"title": "Город на полу",
+"ask": "Нам тесно на коврике. Построим новый район прямо на полу?",
+"steps": [
+"Наклейте малярным скотчем на пол дороги и перекрёстки",
+"Поставьте дома из кубиков",
+"Катайте машинки и придумывайте, кто куда едет"
+],
+"tip": "Скотч легко снимается с ламината и плитки, с ковра хуже."
+},
+"en": {
+"title": "Floor city",
+"ask": "We're cramped on the rug. Shall we build a new district right on the floor?",
+"steps": [
+"Tape roads and crossings on the floor",
+"Put up block houses",
+"Drive cars about and make up where they go"
+],
+"tip": "Tape lifts easily from laminate and tiles, less so from carpet."
+}
+},
+{
+"id": "train",
+"folk": "builder",
+"age": [
+1,
+4
+],
+"min": 10,
+"prep": 0,
+"mess": 0,
+"energy": 0,
+"place": [
+"home"
+],
+"needs": [
+"duplo"
+],
+"extra": [
+"blocks"
+],
+"skills": [
+"count",
+"imagine",
+"speech"
+],
+"becomes": "machine",
+"ru": {
+"title": "Поезд в гости",
+"ask": "Жители хотят съездить в гости к бабушке на другой конец коврика. Нужен поезд!",
+"steps": [
+"Выложите кубики в ряд – вагоны",
+"Посадите в каждый вагон игрушку",
+"Возите поезд по комнате и объявляйте остановки"
+],
+"tip": "Можно лежать и только объявлять: «Станция Диван!»"
+},
+"en": {
+"title": "A train",
+"ask": "The townsfolk want to visit granny at the far end of the rug. They need a train!",
+"steps": [
+"Line up blocks as carriages",
+"Put a toy in each",
+"Drive the train round the room calling out stops"
+],
+"tip": "You can lie down and just announce: 'Sofa Station!'"
+}
+},
+{
+"id": "ship_build",
+"folk": "builder",
+"age": [
+3,
+6
+],
+"min": 15,
+"prep": 0,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"duplo"
+],
+"extra": [],
+"skills": [
+"imagine",
+"hands"
+],
+"becomes": "boat",
+"ru": {
+"title": "Корабль из деталей",
+"ask": "Лодочнику Якорю нужен корабль побольше лодки. Построишь?",
+"steps": [
+"Соберите вместе дно и борта",
+"Пусть ребёнок добавит мачту, капитанский мостик и пушку",
+"Отправьтесь в плавание по ковру"
+],
+"tip": "Старшим предложите построить и порт."
+},
+"en": {
+"title": "A brick ship",
+"ask": "Anchor the boatman needs something bigger than a rowing boat. Will you build a ship?",
+"steps": [
+"Build the hull and sides together",
+"Let the child add a mast, a bridge and a cannon",
+"Set sail across the rug"
+],
+"tip": "Older ones can build a harbour too."
+}
+},
+{
+"id": "puzzle_map",
+"folk": "librarian",
+"age": [
+2,
+6
+],
+"min": 15,
+"prep": 0,
+"mess": 0,
+"energy": 0,
+"place": [
+"home",
+"road"
+],
+"needs": [
+"puzzle"
+],
+"extra": [],
+"skills": [
+"count",
+"color",
+"hands"
+],
+"becomes": "map",
+"ru": {
+"title": "Пазл для библиотеки",
+"ask": "Картина в библиотеке рассыпалась на кусочки! Соберёшь?",
+"steps": [
+"Выберите пазл по возрасту",
+"Найдите сначала уголки и края",
+"Называйте, что на кусочке: глаз, небо, колесо"
+],
+"tip": "Если трудно, подложите под пазл картинку с коробки."
+},
+"en": {
+"title": "Library puzzle",
+"ask": "The picture in the library fell to pieces! Will you put it back together?",
+"steps": [
+"Pick a puzzle for their age",
+"Find the corners and edges first",
+"Name what's on each piece: an eye, sky, a wheel"
+],
+"tip": "If it's hard, lay the box picture underneath."
+}
+},
+{
+"id": "book_hunt",
+"folk": "librarian",
+"age": [
+2,
+6
+],
+"min": 10,
+"prep": 0,
+"mess": 0,
+"energy": 0,
+"place": [
+"home",
+"road"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"speech",
+"count"
+],
+"becomes": "book",
+"ru": {
+"title": "Найди на картинке",
+"ask": "Я потерял очки и ничего не вижу. Поищешь на картинке за меня?",
+"steps": [
+"Откройте книжку с большими картинками",
+"Просите найти: кошку, что-нибудь красное, три яблока",
+"Потом пусть ребёнок загадывает вам"
+],
+"tip": "Работает даже лёжа – нужна только книжка."
+},
+"en": {
+"title": "Find in the picture",
+"ask": "I've lost my glasses and can't see a thing. Will you look at the picture for me?",
+"steps": [
+"Open a book with big pictures",
+"Ask them to find: a cat, something red, three apples",
+"Then let the child set you puzzles"
+],
+"tip": "Works lying down – all you need is a book."
+}
+},
+{
+"id": "socks_pairs",
+"folk": "librarian",
+"age": [
+2,
+5
+],
+"min": 10,
+"prep": 1,
+"mess": 0,
+"energy": 0,
+"place": [
+"home"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"count",
+"color",
+"speech"
+],
+"becomes": "toy",
+"ru": {
+"title": "Найди пару носкам",
+"ask": "Великанские носки перепутались, и в городе от них никакой пользы! Разберёшь по парам?",
+"steps": [
+"Высыпьте кучу чистых носков",
+"Найдите вместе первую пару",
+"Пусть ребёнок ищет остальные, а вы складываете"
+],
+"tip": "Заодно и бельё разобрали."
+},
+"en": {
+"title": "Sock pairs",
+"ask": "The giant's socks are all muddled and no use to anyone! Will you pair them up?",
+"steps": [
+"Tip out a heap of clean socks",
+"Find the first pair together",
+"Let the child find the rest while you fold"
+],
+"tip": "Laundry sorted too."
+}
+},
+{
+"id": "memory_cards",
+"folk": "librarian",
+"age": [
+3,
+6
+],
+"min": 15,
+"prep": 5,
+"mess": 0,
+"energy": 0,
+"place": [
+"home",
+"road"
+],
+"needs": [
+"paper",
+"markers"
+],
+"extra": [],
+"skills": [
+"count",
+"speech"
+],
+"becomes": "book",
+"ru": {
+"title": "Найди пару",
+"ask": "В библиотеке перепутались карточки. Найдёшь одинаковые?",
+"steps": [
+"Нарисуйте на карточках по две одинаковые картинки: 4–6 пар",
+"Переверните и перемешайте",
+"Открывайте по две – совпало, забираете"
+],
+"tip": "Малышам хватит трёх пар картинками вверх."
+},
+"en": {
+"title": "Memory pairs",
+"ask": "The library cards got mixed up. Can you find the matching ones?",
+"steps": [
+"Draw pairs of pictures on cards: 4–6 pairs",
+"Turn them over and shuffle",
+"Flip two at a time – a match, you keep them"
+],
+"tip": "Three face-up pairs is enough for toddlers."
+}
+},
+{
+"id": "sort_spoons",
+"folk": "librarian",
+"age": [
+1,
+3
+],
+"min": 10,
+"prep": 1,
+"mess": 0,
+"energy": 0,
+"place": [
+"home"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"count",
+"hands"
+],
+"becomes": "toy",
+"ru": {
+"title": "Ложки и крышки",
+"ask": "Мне подарили целую кухню посуды, а я не знаю, что куда. Поможешь?",
+"steps": [
+"Насыпьте в миску ложки, крышечки, прищепки",
+"Поставьте пару пустых мисок",
+"Попросите разложить: ложки сюда, крышки туда"
+],
+"tip": "Самые маленькие просто перекладывают – это тоже здорово."
+},
+"en": {
+"title": "Spoons and lids",
+"ask": "Someone gave me a whole kitchen of dishes and I don't know where things go. Will you help?",
+"steps": [
+"Fill a bowl with spoons, lids, pegs",
+"Set out a couple of empty bowls",
+"Ask: spoons here, lids there"
+],
+"tip": "The littlest just move things – that's great too."
+}
+},
+{
+"id": "story_time",
+"folk": "librarian",
+"age": [
+1,
+6
+],
+"min": 15,
+"prep": 0,
+"mess": 0,
+"energy": 0,
+"place": [
+"home",
+"road"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"speech",
+"imagine"
+],
+"becomes": "book",
+"ru": {
+"title": "Сказка с продолжением",
+"ask": "В библиотеке тихий час. Почитаешь вслух нашим жителям?",
+"steps": [
+"Возьмите любимую книжку",
+"Читайте, а на интересном месте спрашивайте: а что дальше?",
+"Пусть ребёнок досочиняет конец"
+],
+"tip": "Отлично подходит, когда силы на нуле."
+},
+"en": {
+"title": "Story with a twist",
+"ask": "It's quiet hour at the library. Will you read to our townsfolk?",
+"steps": [
+"Take a favourite book",
+"Read, and at the exciting bit ask: what happens next?",
+"Let the child invent the ending"
+],
+"tip": "Perfect when you're out of energy."
+}
+},
+{
+"id": "what_missing",
+"folk": "librarian",
+"age": [
+3,
+6
+],
+"min": 10,
+"prep": 0,
+"mess": 0,
+"energy": 0,
+"place": [
+"home",
+"road"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"count",
+"speech"
+],
+"becomes": "book",
+"ru": {
+"title": "Что пропало",
+"ask": "В библиотеке завёлся воришка – всё время что-то пропадает! Поймаешь его?",
+"steps": [
+"Разложите 4–5 игрушек или предметов",
+"Ребёнок закрывает глаза, вы убираете один",
+"Угадывает, что пропало, потом меняетесь"
+],
+"tip": "В кафе подойдут сахарницы, ложки и салфетки."
+},
+"en": {
+"title": "What's missing",
+"ask": "There's a thief in the library – things keep vanishing! Will you catch them?",
+"steps": [
+"Set out 4–5 toys or objects",
+"The child shuts their eyes, you take one away",
+"They guess what's gone, then swap"
+],
+"tip": "In a café use sugar packets, spoons and napkins."
+}
+},
+{
+"id": "shadow_match",
+"folk": "librarian",
+"age": [
+4,
+6
+],
+"min": 15,
+"prep": 5,
+"mess": 0,
+"energy": 0,
+"place": [
+"home"
+],
+"needs": [
+"paper",
+"pencils"
+],
+"extra": [],
+"skills": [
+"count",
+"hands"
+],
+"becomes": "map",
+"ru": {
+"title": "Найди тень",
+"ask": "Тени в городе отклеились от своих хозяев! Вернёшь каждую на место?",
+"steps": [
+"Обведите на листе 4–5 предметов: ложку, ключ, кубик",
+"Закрасьте контуры карандашом – это тени",
+"Пусть ребёнок положит каждый предмет на свою тень"
+],
+"tip": "Обведите и игрушки, и ладошку ребёнка."
+},
+"en": {
+"title": "Match the shadow",
+"ask": "The town's shadows came unstuck from their owners! Can you put each back?",
+"steps": [
+"Trace 4–5 objects on paper: a spoon, a key, a block",
+"Shade the outlines in – those are shadows",
+"Let the child lay each object on its shadow"
+],
+"tip": "Trace toys and the child's hand too."
+}
+},
+{
+"id": "big_small",
+"folk": "librarian",
+"age": [
+2,
+4
+],
+"min": 10,
+"prep": 0,
+"mess": 0,
+"energy": 0,
+"place": [
+"home",
+"road"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"count",
+"speech"
+],
+"becomes": "book",
+"ru": {
+"title": "Большой и маленький",
+"ask": "Великан, ты огромный, а мы крошечные! Покажешь, что ещё бывает большим и маленьким?",
+"steps": [
+"Найдите вокруг пару: большая ложка и маленькая, большая и маленькая чашка",
+"Расставьте их по росту",
+"Спрашивайте: а кто ещё большой?"
+],
+"tip": "Без всякой подготовки, хоть в очереди."
+},
+"en": {
+"title": "Big and small",
+"ask": "Giant, you're huge and we're tiny! Show us what else comes big and small?",
+"steps": [
+"Find pairs nearby: a big spoon and a small one, a big cup and a small one",
+"Line them up by size",
+"Ask: who else is big?"
+],
+"tip": "No prep at all – even in a queue."
+}
+},
+{
+"id": "pasta_count",
+"folk": "librarian",
+"age": [
+3,
+6
+],
+"min": 10,
+"prep": 1,
+"mess": 0,
+"energy": 0,
+"place": [
+"home"
+],
+"needs": [
+"pasta",
+"paper",
+"markers"
+],
+"extra": [],
+"skills": [
+"count",
+"hands"
+],
+"becomes": "book",
+"ru": {
+"title": "Макароны по счёту",
+"ask": "Я пишу учебник для городской школы. Поможешь посчитать?",
+"steps": [
+"Напишите на бумажных кружках цифры от 1 до 5",
+"Пусть ребёнок положит на каждый столько макарон, сколько написано",
+"Проверяйте вместе вслух"
+],
+"tip": "Малышам – только от 1 до 3, с точками вместо цифр."
+},
+"en": {
+"title": "Pasta counting",
+"ask": "I'm writing a textbook for the town school. Will you help me count?",
+"steps": [
+"Write numbers 1 to 5 on paper circles",
+"Let the child put that many pasta pieces on each",
+"Check together out loud"
+],
+"tip": "For toddlers: just 1 to 3, with dots instead of numbers."
+}
+},
+{
+"id": "doctor_patient",
+"folk": "lamplighter",
+"age": [
+2,
+6
+],
+"min": 15,
+"prep": 0,
+"mess": 0,
+"energy": 0,
+"place": [
+"home",
+"road"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"speech",
+"imagine"
+],
+"becomes": "show",
+"ru": {
+"title": "Лечим пациента",
+"ask": "Я совсем устал и, кажется, заболел. Полечишь? Только пациентом пусть будет мама или папа.",
+"steps": [
+"Ложитесь на диван – вы пациент",
+"Пусть ребёнок слушает, мажет, бинтует и даёт «лекарство»",
+"Жалуйтесь на смешные болячки: пятка чихает, ухо скрипит"
+],
+"tip": "Можно закрыть глаза – это называется «пациент спит»."
+},
+"en": {
+"title": "Treat the patient",
+"ask": "I'm worn out and feel poorly. Will you nurse me? Mum or dad can play the patient.",
+"steps": [
+"Lie on the sofa – you're the patient",
+"Let the child listen, rub in cream, bandage and give 'medicine'",
+"Complain of silly ills: a sneezing heel, a squeaky ear"
+],
+"tip": "You may close your eyes – that's called 'the patient is asleep'."
+}
+},
+{
+"id": "car_mountain",
+"folk": "lamplighter",
+"age": [
+1,
+5
+],
+"min": 10,
+"prep": 0,
+"mess": 0,
+"energy": 0,
+"place": [
+"home"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"body",
+"senses",
+"imagine"
+],
+"becomes": "road",
+"ru": {
+"title": "Я гора, ты машинка",
+"ask": "Мне нужно проверить горную дорогу. А гора – это твой взрослый!",
+"steps": [
+"Ложитесь на пол или диван",
+"Пусть ребёнок катает по вам машинку: по спине, по ногам, через плечо",
+"Иногда устраивайте «землетрясение»"
+],
+"tip": "Машинка на спине – почти массаж. Взрослым тоже полезно."
+},
+"en": {
+"title": "I'm a mountain",
+"ask": "I need to test the mountain road. And the mountain is your grown-up!",
+"steps": [
+"Lie on the floor or sofa",
+"Let the child drive a toy car over you: back, legs, shoulder",
+"Now and then cause an 'earthquake'"
+],
+"tip": "A car on your back is almost a massage. Good for grown-ups too."
+}
+},
+{
+"id": "torch_shadows",
+"folk": "lamplighter",
+"age": [
+2,
+6
+],
+"min": 15,
+"prep": 1,
+"mess": 0,
+"energy": 0,
+"place": [
+"home"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"imagine",
+"speech",
+"senses"
+],
+"becomes": "lamp",
+"ru": {
+"title": "Театр теней",
+"ask": "Вечером я показываю спектакль теней. Сыграешь в нём главную роль?",
+"steps": [
+"Выключите свет и включите фонарик",
+"Покажите тени руками: зайчика, собаку, птицу",
+"Пусть ребёнок показывает свои, а вы угадываете"
+],
+"tip": "Фонарь можно держать лёжа, направив на стену."
+},
+"en": {
+"title": "Shadow theatre",
+"ask": "In the evening I put on a shadow show. Will you play the lead?",
+"steps": [
+"Turn off the light and switch on a torch",
+"Make hand shadows: a rabbit, a dog, a bird",
+"Let the child make theirs while you guess"
+],
+"tip": "You can hold the torch lying down, aimed at the wall."
+}
+},
+{
+"id": "sleeping_bunnies",
+"folk": "lamplighter",
+"age": [
+1,
+5
+],
+"min": 10,
+"prep": 0,
+"mess": 0,
+"energy": 0,
+"place": [
+"home"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"body",
+"speech"
+],
+"becomes": "music",
+"ru": {
+"title": "Спящие зайчики",
+"ask": "В городе пора спать, а зайчики не спят! Проверишь, кто как притворяется?",
+"steps": [
+"Ребёнок ложится и замирает – зайчик спит",
+"Вы тихо считаете до десяти",
+"«Зайчики, проснитесь!» – и он скачет, пока вы снова не скажете «спать»"
+],
+"tip": "Вы при этом можете лежать рядом."
+},
+"en": {
+"title": "Sleeping bunnies",
+"ask": "It's bedtime in town but the bunnies won't sleep! Can you check who's pretending?",
+"steps": [
+"The child lies still – a sleeping bunny",
+"You quietly count to ten",
+"'Wake up, bunnies!' – and they hop until you say 'sleep' again"
+],
+"tip": "You can lie beside them the whole time."
+}
+},
+{
+"id": "touch_guess",
+"folk": "lamplighter",
+"age": [
+2,
+6
+],
+"min": 10,
+"prep": 1,
+"mess": 0,
+"energy": 0,
+"place": [
+"home",
+"road"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"senses",
+"speech"
+],
+"becomes": "book",
+"ru": {
+"title": "Угадай на ощупь",
+"ask": "Ночью в городе темно, и я всё узнаю на ощупь. А ты так сможешь?",
+"steps": [
+"Положите в мешок или наволочку 4–5 знакомых вещей",
+"Ребёнок трогает, не глядя, и угадывает",
+"Потом пусть он прячет для вас"
+],
+"tip": "Ложка, мячик, носок, кубик – что угодно из-под руки."
+},
+"en": {
+"title": "Guess by touch",
+"ask": "It's dark in town at night and I know everything by touch. Can you?",
+"steps": [
+"Put 4–5 familiar things in a bag or pillowcase",
+"The child feels without looking and guesses",
+"Then they hide things for you"
+],
+"tip": "A spoon, a ball, a sock, a block – whatever's to hand."
+}
+},
+{
+"id": "back_drawing",
+"folk": "lamplighter",
+"age": [
+3,
+6
+],
+"min": 10,
+"prep": 0,
+"mess": 0,
+"energy": 0,
+"place": [
+"home",
+"road"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"senses",
+"speech"
+],
+"becomes": "letter",
+"ru": {
+"title": "Рисунок на спине",
+"ask": "Я пишу записки прямо на спинах. Угадаешь, что я нарисовал?",
+"steps": [
+"Ложитесь на живот – ребёнок рисует пальцем у вас на спине",
+"Угадывайте: солнце? домик?",
+"Поменяйтесь"
+],
+"tip": "Можно лежать с закрытыми глазами – так даже честнее."
+},
+"en": {
+"title": "Drawing on backs",
+"ask": "I write notes right on people's backs. Can you guess what I drew?",
+"steps": [
+"Lie on your tummy – the child draws on your back with a finger",
+"Guess: a sun? a house?",
+"Swap"
+],
+"tip": "Eyes closed is fine – fairer, even."
+}
+},
+{
+"id": "whisper_orders",
+"folk": "lamplighter",
+"age": [
+2,
+6
+],
+"min": 10,
+"prep": 0,
+"mess": 0,
+"energy": 0,
+"place": [
+"home",
+"road"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"speech",
+"body"
+],
+"becomes": "show",
+"ru": {
+"title": "Тихие поручения",
+"ask": "Тсс, жители спят! Я передаю поручения только шёпотом.",
+"steps": [
+"Шепчите ребёнку поручение: принеси что-то синее, обними кота, прыгни три раза",
+"Он выполняет и шепчет вам своё",
+"Вы выполняете его лёжа – как сможете"
+],
+"tip": "Кто заговорил громко – тот проиграл и смеётся."
+},
+"en": {
+"title": "Whispered errands",
+"ask": "Shh, the town's asleep! I only give errands in a whisper.",
+"steps": [
+"Whisper an errand: bring something blue, hug the cat, jump three times",
+"They do it and whisper you one",
+"You do theirs lying down, as best you can"
+],
+"tip": "Whoever talks out loud loses – and laughs."
+}
+},
+{
+"id": "blanket_tent",
+"folk": "lamplighter",
+"age": [
+2,
+6
+],
+"min": 20,
+"prep": 3,
+"mess": 0,
+"energy": 0,
+"place": [
+"home"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"imagine",
+"speech"
+],
+"becomes": "lamp",
+"ru": {
+"title": "Ночной шалаш",
+"ask": "Я ночую в походном шалаше. Построите такой же под столом?",
+"steps": [
+"Накиньте плед на стол или стулья",
+"Залезайте внутрь с фонариком и подушками",
+"Рассказывайте шёпотом истории или просто лежите"
+],
+"tip": "Шалаш – лучшее место, чтобы взрослому полежать."
+},
+"en": {
+"title": "Night den",
+"ask": "I sleep in a camping den. Will you build one under the table?",
+"steps": [
+"Throw a blanket over a table or chairs",
+"Crawl in with a torch and pillows",
+"Whisper stories or just lie there"
+],
+"tip": "A den is the best place for a grown-up to lie down."
+}
+},
+{
+"id": "massage_story",
+"folk": "lamplighter",
+"age": [
+1,
+6
+],
+"min": 10,
+"prep": 0,
+"mess": 0,
+"energy": 0,
+"place": [
+"home"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"senses",
+"speech"
+],
+"becomes": "show",
+"ru": {
+"title": "Массаж-сказка",
+"ask": "Мне нужна сказка на ночь, а рассказывать её будут пальцы!",
+"steps": [
+"Ребёнок ложится на живот",
+"Рассказывайте: шёл дождик (стучите пальцами), прошёл слон (ладонями), проползла змейка",
+"Потом пусть он «рассказывает» на вашей спине"
+],
+"tip": "Самая расслабляющая игра для обоих."
+},
+"en": {
+"title": "Massage story",
+"ask": "I need a bedtime story – and fingers will tell it!",
+"steps": [
+"The child lies on their tummy",
+"Tell it: rain fell (tap fingers), an elephant walked by (palms), a snake slid past",
+"Then they 'tell' it on your back"
+],
+"tip": "The most relaxing game for both of you."
+}
+},
+{
+"id": "sound_guess",
+"folk": "lamplighter",
+"age": [
+2,
+6
+],
+"min": 10,
+"prep": 0,
+"mess": 0,
+"energy": 0,
+"place": [
+"home",
+"road",
+"out"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"senses",
+"speech"
+],
+"becomes": "music",
+"ru": {
+"title": "Что за звук?",
+"ask": "Ночью я слышу каждый шорох. А ты услышишь?",
+"steps": [
+"Лягте и закройте глаза вместе",
+"Слушайте минуту тишины",
+"Называйте по очереди всё, что услышали: машина, часы, птица"
+],
+"tip": "На улице и в машине тоже работает."
+},
+"en": {
+"title": "What's that sound?",
+"ask": "At night I hear every rustle. Can you?",
+"steps": [
+"Lie down and close your eyes together",
+"Listen to a minute of quiet",
+"Take turns naming everything you heard: a car, a clock, a bird"
+],
+"tip": "Works outside and in the car too."
+}
+},
+{
+"id": "toy_hide",
+"folk": "lamplighter",
+"age": [
+2,
+5
+],
+"min": 10,
+"prep": 0,
+"mess": 0,
+"energy": 0,
+"place": [
+"home"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"count",
+"speech",
+"body"
+],
+"becomes": "toy",
+"ru": {
+"title": "Горячо-холодно",
+"ask": "Я спрятал фонарь и не помню где! Найдёшь по подсказкам?",
+"steps": [
+"Спрячьте игрушку, не вставая с дивана",
+"Подсказывайте: холодно, теплее, горячо!",
+"Потом прячет ребёнок, а вы ищете глазами"
+],
+"tip": "Можно прятать даже на себе – под подушкой, в рукаве."
+},
+"en": {
+"title": "Hot and cold",
+"ask": "I hid my lantern and forgot where! Can you find it with clues?",
+"steps": [
+"Hide a toy without leaving the sofa",
+"Give clues: cold, warmer, hot!",
+"Then the child hides and you search with your eyes"
+],
+"tip": "You can even hide it on yourself – under a cushion, up a sleeve."
+}
+},
+{
+"id": "audio_tale",
+"folk": "lamplighter",
+"age": [
+2,
+6
+],
+"min": 20,
+"prep": 1,
+"mess": 0,
+"energy": 0,
+"place": [
+"home",
+"road"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"speech",
+"imagine"
+],
+"becomes": "book",
+"ru": {
+"title": "Сказка в темноте",
+"ask": "В городе погасили фонари, а спать ещё рано. Послушаешь сказку?",
+"steps": [
+"Включите аудиосказку или расскажите свою",
+"Лягте рядом, можно под пледом",
+"После – спросите, кто там был самый смешной"
+],
+"tip": "Своя сказка про жителей города – самый лучший вариант."
+},
+"en": {
+"title": "Tale in the dark",
+"ask": "The streetlights are off in town but it's too early for bed. Will you listen to a story?",
+"steps": [
+"Play an audio story or tell your own",
+"Lie together, under a blanket if you like",
+"Afterwards ask who was funniest"
+],
+"tip": "Your own tale about the townsfolk is the best of all."
+}
+},
+{
+"id": "salt_cookies",
+"folk": "baker",
+"age": [
+2,
+6
+],
+"min": 25,
+"prep": 10,
+"mess": 1,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"flour_salt"
+],
+"extra": [
+"gouache",
+"brushes"
+],
+"skills": [
+"hands",
+"senses"
+],
+"becomes": "toy",
+"ru": {
+"title": "Печенье из солёного теста",
+"ask": "Мне заказали сто печенюшек для витрины, а руки у меня всего две. Поможешь?",
+"steps": [
+"Смешайте стакан муки, полстакана соли и воду до мягкого теста",
+"Раскатайте и вырезайте формочками или стаканом",
+"Высушите в духовке на 100° около часа",
+"На следующий день можно раскрасить"
+],
+"tip": "Есть это печенье нельзя – скажите сразу, оно «для витрины»."
+},
+"en": {
+"title": "Salt-dough cookies",
+"ask": "I've an order for a hundred window cookies and only two hands. Will you help?",
+"steps": [
+"Mix a cup of flour, half a cup of salt and water into soft dough",
+"Roll and cut with cutters or a cup",
+"Dry in a 100°C oven for about an hour",
+"Paint them the next day"
+],
+"tip": "Not for eating – tell them right away, they're 'for the shop window'."
+}
+},
+{
+"id": "wash_veg",
+"folk": "baker",
+"age": [
+1,
+4
+],
+"min": 10,
+"prep": 2,
+"mess": 1,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"basin"
+],
+"extra": [],
+"skills": [
+"senses",
+"hands",
+"speech"
+],
+"becomes": "cake",
+"ru": {
+"title": "Моем овощи",
+"ask": "Я варю суп, а овощи все в земле. Помоешь?",
+"steps": [
+"Налейте в тазик немного воды",
+"Дайте картошку, морковку и щётку",
+"Мойте вместе и называйте овощи"
+],
+"tip": "Потом эти же овощи пойдут в настоящий суп – ребёнок будет гордиться."
+},
+"en": {
+"title": "Washing veg",
+"ask": "I'm making soup and the veg is all muddy. Will you wash it?",
+"steps": [
+"Put a little water in a basin",
+"Hand over potatoes, carrots and a brush",
+"Wash together naming each vegetable"
+],
+"tip": "Then use them in real soup – they'll be so proud."
+}
+},
+{
+"id": "sandwich_faces",
+"folk": "baker",
+"age": [
+2,
+6
+],
+"min": 15,
+"prep": 5,
+"mess": 1,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"imagine",
+"hands",
+"color"
+],
+"becomes": "cake",
+"ru": {
+"title": "Весёлые бутерброды",
+"ask": "В пекарне праздник, а угощение скучное. Сделаешь бутерброды с рожицами?",
+"steps": [
+"Нарежьте хлеб, огурец, сыр, помидоры черри",
+"Намажьте хлеб маслом или творожным сыром",
+"Пусть ребёнок выкладывает рожицу: глаза, нос, улыбку"
+],
+"tip": "Это заодно и перекус – двойная польза."
+},
+"en": {
+"title": "Funny-face sandwiches",
+"ask": "There's a party at the bakery and the food is boring. Will you make sandwiches with faces?",
+"steps": [
+"Slice bread, cucumber, cheese, cherry tomatoes",
+"Spread the bread with butter or cream cheese",
+"Let the child lay out a face: eyes, nose, smile"
+],
+"tip": "It's a snack too – two jobs at once."
+}
+},
+{
+"id": "pour_cups",
+"folk": "baker",
+"age": [
+1,
+4
+],
+"min": 10,
+"prep": 2,
+"mess": 2,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"grain",
+"basin"
+],
+"extra": [],
+"skills": [
+"hands",
+"senses",
+"count"
+],
+"becomes": "cake",
+"ru": {
+"title": "Пересыпаем крупу",
+"ask": "Мне привезли мешок крупы, а банки пустые. Пересыплешь?",
+"steps": [
+"Насыпьте крупу в тазик",
+"Дайте ложки, стаканчики, воронку",
+"Пусть ребёнок пересыпает из одного в другое"
+],
+"tip": "Подстелите простыню – потом всё соберёте в один угол."
+},
+"en": {
+"title": "Pouring grain",
+"ask": "A sack of grain arrived and my jars are empty. Will you fill them?",
+"steps": [
+"Pour grain into a basin",
+"Hand over spoons, cups, a funnel",
+"Let the child pour from one to another"
+],
+"tip": "Lay a sheet underneath – easy to gather it all up after."
+}
+},
+{
+"id": "pretend_cafe",
+"folk": "baker",
+"age": [
+2,
+6
+],
+"min": 20,
+"prep": 2,
+"mess": 0,
+"energy": 0,
+"place": [
+"home"
+],
+"needs": [],
+"extra": [
+"playdough"
+],
+"skills": [
+"speech",
+"imagine",
+"count"
+],
+"becomes": "show",
+"ru": {
+"title": "Кафе «У великана»",
+"ask": "Я хочу открыть кафе, но не знаю, как это делается. Поиграешь со мной?",
+"steps": [
+"Ребёнок – официант, вы – посетитель (можно с дивана)",
+"Делайте заказы: чай, пирог, мороженое",
+"Пусть он «готовит» из игрушек и приносит, а вы расплачиваетесь пуговицами"
+],
+"tip": "Сложные заказы для старших: «два пирога и один без сахара»."
+},
+"en": {
+"title": "Giant's café",
+"ask": "I want to open a café but don't know how. Will you play with me?",
+"steps": [
+"The child is the waiter, you're the customer (from the sofa is fine)",
+"Order: tea, pie, ice cream",
+"They 'cook' with toys and serve, you pay in buttons"
+],
+"tip": "Tricky orders for older ones: 'two pies, one without sugar'."
+}
+},
+{
+"id": "color_rice",
+"folk": "baker",
+"age": [
+2,
+5
+],
+"min": 15,
+"prep": 5,
+"mess": 1,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"grain",
+"food_color"
+],
+"extra": [],
+"skills": [
+"color",
+"senses",
+"hands"
+],
+"becomes": "garden",
+"ru": {
+"title": "Цветной рис",
+"ask": "Мне нужен разноцветный рис для торта. Покрасишь?",
+"steps": [
+"Насыпьте рис в пакеты с застёжкой",
+"Капните по паре капель красителя и чуть уксуса",
+"Пусть ребёнок трясёт и мнёт пакет",
+"Высушите на подносе"
+],
+"tip": "Потом из цветного риса выйдет отличная сенсорная коробка."
+},
+"en": {
+"title": "Coloured rice",
+"ask": "I need rainbow rice for a cake. Will you dye some?",
+"steps": [
+"Put rice in zip bags",
+"Add a couple of drops of colouring and a splash of vinegar",
+"Let the child shake and squish the bag",
+"Dry on a tray"
+],
+"tip": "It makes a great sensory bin afterwards."
+}
+},
+{
+"id": "bake_real",
+"folk": "baker",
+"age": [
+3,
+6
+],
+"min": 30,
+"prep": 10,
+"mess": 2,
+"energy": 2,
+"place": [
+"home"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"hands",
+"count",
+"senses"
+],
+"becomes": "cake",
+"ru": {
+"title": "Печём по-настоящему",
+"ask": "Я придумала новый рецепт и ищу помощника. Испечём вместе?",
+"steps": [
+"Возьмите простое тесто: блины, сырники или кексы",
+"Дайте ребёнку отмерять, сыпать и мешать",
+"Покажите, как разбивать яйцо",
+"Плиту и духовку оставьте себе"
+],
+"tip": "Пусть всё будет немного криво – так вкуснее."
+},
+"en": {
+"title": "Real baking",
+"ask": "I've a new recipe and need a helper. Shall we bake together?",
+"steps": [
+"Pick something simple: pancakes or muffins",
+"Let the child measure, pour and stir",
+"Show how to crack an egg",
+"Keep the hob and oven for yourself"
+],
+"tip": "A bit wonky tastes better."
+}
+},
+{
+"id": "bean_sprout",
+"folk": "gardener",
+"age": [
+2,
+6
+],
+"min": 10,
+"prep": 5,
+"mess": 1,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"cotton"
+],
+"extra": [],
+"skills": [
+"senses",
+"speech"
+],
+"becomes": "garden",
+"ru": {
+"title": "Растим фасоль",
+"ask": "Мне нужна волшебная фасоль, чтобы город позеленел. Посадишь?",
+"steps": [
+"Положите в банку или стакан влажную вату",
+"Пусть ребёнок положит сверху 2–3 фасолины",
+"Поставьте на окно и поливайте каждый день"
+],
+"tip": "Через пару дней появится росток – вот повод заглядывать каждое утро."
+},
+"en": {
+"title": "Growing a bean",
+"ask": "I need a magic bean to make the town green. Will you plant one?",
+"steps": [
+"Put damp cotton wool in a jar or glass",
+"Let the child lay 2–3 beans on top",
+"Put it on the windowsill and water daily"
+],
+"tip": "A sprout appears in days – a reason to check every morning."
+}
+},
+{
+"id": "sensory_bin",
+"folk": "gardener",
+"age": [
+1,
+4
+],
+"min": 15,
+"prep": 3,
+"mess": 1,
+"energy": 0,
+"place": [
+"home"
+],
+"needs": [
+"grain",
+"basin"
+],
+"extra": [],
+"skills": [
+"senses",
+"hands"
+],
+"becomes": "garden",
+"ru": {
+"title": "Клад в крупе",
+"ask": "Я закопал семечки и забыл где. Поищешь в грядке из крупы?",
+"steps": [
+"Насыпьте крупу в тазик",
+"Спрячьте в ней мелкие игрушки",
+"Пусть ребёнок копает руками или ложкой и достаёт клад"
+],
+"tip": "Можно сидеть рядом, ничего не делая, – это нормально."
+},
+"en": {
+"title": "Treasure in grain",
+"ask": "I buried some seeds and forgot where. Will you dig in the grain bed?",
+"steps": [
+"Pour grain into a basin",
+"Hide small toys in it",
+"Let the child dig with hands or a spoon for the treasure"
+],
+"tip": "You can sit by doing nothing – that's fine."
+}
+},
+{
+"id": "leaf_hunt",
+"folk": "gardener",
+"age": [
+1,
+6
+],
+"min": 20,
+"prep": 0,
+"mess": 0,
+"energy": 1,
+"place": [
+"out"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"senses",
+"speech",
+"count",
+"body"
+],
+"becomes": "garden",
+"ru": {
+"title": "Охота за листьями",
+"ask": "Я собираю листья для гербария. Принесёшь с прогулки?",
+"steps": [
+"Возьмите пакет на прогулку",
+"Ищите листья разной формы и цвета",
+"Дома разложите их от маленького к большому"
+],
+"tip": "Зимой – шишки, веточки и камешки."
+},
+"en": {
+"title": "Leaf hunt",
+"ask": "I'm collecting leaves for my album. Will you bring some back from a walk?",
+"steps": [
+"Take a bag on the walk",
+"Look for leaves of different shapes and colours",
+"At home line them up smallest to biggest"
+],
+"tip": "In winter: cones, twigs and pebbles."
+}
+},
+{
+"id": "ice_rescue",
+"folk": "gardener",
+"age": [
+2,
+6
+],
+"min": 20,
+"prep": 5,
+"mess": 2,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"basin"
+],
+"extra": [
+"food_color"
+],
+"skills": [
+"senses",
+"hands"
+],
+"becomes": "statue",
+"ru": {
+"title": "Спасаем из льда",
+"ask": "Ночью ударил мороз, и игрушки примёрзли! Растопишь лёд?",
+"steps": [
+"Накануне заморозьте мелкие игрушки в контейнере с водой",
+"Положите лёд в тазик",
+"Дайте тёплую воду, ложку, пипетку – пусть спасает"
+],
+"tip": "Капля красителя в тёплой воде делает таяние красивым."
+},
+"en": {
+"title": "Ice rescue",
+"ask": "There was a frost last night and the toys froze! Will you melt the ice?",
+"steps": [
+"The night before, freeze small toys in a tub of water",
+"Put the ice in a basin",
+"Hand over warm water, a spoon, a dropper – let them rescue"
+],
+"tip": "A drop of colouring in the warm water makes melting pretty."
+}
+},
+{
+"id": "nature_bracelet",
+"folk": "gardener",
+"age": [
+2,
+6
+],
+"min": 15,
+"prep": 2,
+"mess": 0,
+"energy": 1,
+"place": [
+"out"
+],
+"needs": [
+"tape"
+],
+"extra": [],
+"skills": [
+"senses",
+"hands",
+"color"
+],
+"becomes": "garden",
+"ru": {
+"title": "Браслет с прогулки",
+"ask": "Я мечтаю о браслете из всего, что растёт на улице. Соберёшь?",
+"steps": [
+"Наденьте на запястье ребёнка скотч липкой стороной наружу",
+"На прогулке прилепляйте листики, травинки, лепестки",
+"Дома посмотрите, что собралось"
+],
+"tip": "Не рвите цветы с клумб – только то, что упало."
+},
+"en": {
+"title": "Walk bracelet",
+"ask": "I dream of a bracelet made of everything that grows outside. Will you gather one?",
+"steps": [
+"Wrap tape round the child's wrist sticky side out",
+"Stick on leaves, grass, petals as you walk",
+"Look at it together at home"
+],
+"tip": "Only pick up fallen things, not flowers from beds."
+}
+},
+{
+"id": "water_plants",
+"folk": "gardener",
+"age": [
+1,
+4
+],
+"min": 10,
+"prep": 1,
+"mess": 1,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"senses",
+"speech"
+],
+"becomes": "garden",
+"ru": {
+"title": "Поливаем цветы",
+"ask": "Я уезжаю в отпуск и оставляю цветы на тебя. Польёшь?",
+"steps": [
+"Налейте немного воды в маленькую лейку или кружку",
+"Обойдите вместе все цветы в доме",
+"Здоровайтесь с каждым и проверяйте землю пальцем"
+],
+"tip": "Много воды не давайте – цветы не любят болото."
+},
+"en": {
+"title": "Watering plants",
+"ask": "I'm off on holiday and leaving the plants with you. Will you water them?",
+"steps": [
+"Put a little water in a small can or mug",
+"Visit every plant in the house together",
+"Greet each one and check the soil with a finger"
+],
+"tip": "Don't give much water – plants hate a swamp."
+}
+},
+{
+"id": "mud_kitchen",
+"folk": "gardener",
+"age": [
+2,
+6
+],
+"min": 25,
+"prep": 2,
+"mess": 2,
+"energy": 2,
+"place": [
+"out"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"senses",
+"imagine"
+],
+"becomes": "cake",
+"ru": {
+"title": "Кухня из грязи",
+"ask": "Моему огороду нужен суп из луж. Сваришь на прогулке?",
+"steps": [
+"Возьмите старую кастрюльку и ложки",
+"Найдите песок, лужу, траву и камешки",
+"Пусть ребёнок варит «суп» и угощает"
+],
+"tip": "Наденьте то, что не жалко, и смиритесь с грязью."
+},
+"en": {
+"title": "Mud kitchen",
+"ask": "My garden needs puddle soup. Will you cook some outside?",
+"steps": [
+"Bring an old pot and spoons",
+"Find sand, a puddle, grass and pebbles",
+"Let the child cook 'soup' and serve it"
+],
+"tip": "Wear old clothes and make peace with the mud."
+}
+},
+{
+"id": "freeze_dance",
+"folk": "musician",
+"age": [
+2,
+6
+],
+"min": 10,
+"prep": 0,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"body"
+],
+"becomes": "music",
+"ru": {
+"title": "Замри!",
+"ask": "Я играю, а город танцует. Но когда музыка стихает – все замирают! Сыграем?",
+"steps": [
+"Включите весёлую музыку",
+"Танцуйте, а потом нажмите паузу",
+"Кто пошевелился – смешно наказан щекоткой"
+],
+"tip": "Паузу можно ставить лёжа на диване."
+},
+"en": {
+"title": "Freeze dance",
+"ask": "I play and the town dances. But when the music stops – everyone freezes! Shall we?",
+"steps": [
+"Put on happy music",
+"Dance, then hit pause",
+"Whoever moves gets a tickle"
+],
+"tip": "You can work the pause button from the sofa."
+}
+},
+{
+"id": "shakers",
+"folk": "musician",
+"age": [
+1,
+5
+],
+"min": 15,
+"prep": 3,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"grain",
+"tape"
+],
+"extra": [
+"rolls"
+],
+"skills": [
+"senses",
+"hands"
+],
+"becomes": "music",
+"ru": {
+"title": "Погремушки из крупы",
+"ask": "У меня сломались все погремушки! Сделаешь новые для оркестра?",
+"steps": [
+"Насыпьте в баночки или бутылочки разную крупу",
+"Плотно закройте и замотайте скотчем",
+"Слушайте, какая звучит громче, какая тише"
+],
+"tip": "Пустые втулки с крупой, заклеенные бумагой, тоже гремят."
+},
+"en": {
+"title": "Grain shakers",
+"ask": "All my shakers broke! Will you make new ones for the band?",
+"steps": [
+"Pour different grains into small jars or bottles",
+"Close tight and tape them",
+"Listen: which is loud, which is soft"
+],
+"tip": "Cardboard rolls sealed with paper rattle too."
+}
+},
+{
+"id": "pot_drums",
+"folk": "musician",
+"age": [
+1,
+4
+],
+"min": 10,
+"prep": 1,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"body",
+"senses",
+"count"
+],
+"becomes": "music",
+"ru": {
+"title": "Кастрюльный оркестр",
+"ask": "В городе концерт, а барабанщик опаздывает. Заменишь его?",
+"steps": [
+"Поставьте кастрюли и миски вверх дном",
+"Дайте деревянные ложки",
+"Играйте громко-тихо, быстро-медленно, повторяйте ритм друг за другом"
+],
+"tip": "Соседей предупредите заранее."
+},
+"en": {
+"title": "Pot drums",
+"ask": "There's a concert in town and the drummer's late. Will you stand in?",
+"steps": [
+"Set pots and bowls upside down",
+"Hand over wooden spoons",
+"Play loud-soft, fast-slow, copy each other's rhythm"
+],
+"tip": "Warn the neighbours first."
+}
+},
+{
+"id": "animal_walk",
+"folk": "musician",
+"age": [
+1,
+5
+],
+"min": 10,
+"prep": 0,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"body",
+"imagine"
+],
+"becomes": "parade",
+"ru": {
+"title": "Парад зверей",
+"ask": "Я устраиваю парад, и все должны пройти, как звери. Покажешь?",
+"steps": [
+"Включите музыку",
+"Называйте зверя: медведь, зайка, лиса, змея",
+"Ребёнок ходит, как он, а вы угадываете или командуете"
+],
+"tip": "Можно командовать сидя – хватит голоса."
+},
+"en": {
+"title": "Animal parade",
+"ask": "I'm putting on a parade and everyone must walk like animals. Will you show us?",
+"steps": [
+"Put on music",
+"Call out an animal: bear, bunny, fox, snake",
+"The child moves like it while you guess or call"
+],
+"tip": "You can call from a chair – your voice is enough."
+}
+},
+{
+"id": "sing_song",
+"folk": "musician",
+"age": [
+1,
+6
+],
+"min": 10,
+"prep": 0,
+"mess": 0,
+"energy": 0,
+"place": [
+"home",
+"road"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"speech",
+"body"
+],
+"becomes": "music",
+"ru": {
+"title": "Песенка с движениями",
+"ask": "Я сочиняю гимн города, но слов не хватает. Споёшь со мной?",
+"steps": [
+"Пойте знакомую песенку",
+"Добавьте к каждой строчке движение: хлопок, прыжок, кивок",
+"На втором куплете пропускайте слова – пусть ребёнок вставляет"
+],
+"tip": "В машине – без движений, только пение."
+},
+"en": {
+"title": "Action song",
+"ask": "I'm writing the town anthem and run out of words. Will you sing with me?",
+"steps": [
+"Sing a familiar song",
+"Add a movement to each line: clap, jump, nod",
+"In the second verse leave gaps for the child to fill"
+],
+"tip": "In the car – no actions, just singing."
+}
+},
+{
+"id": "ribbon_dance",
+"folk": "musician",
+"age": [
+2,
+6
+],
+"min": 10,
+"prep": 2,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"yarn"
+],
+"extra": [],
+"skills": [
+"body",
+"color"
+],
+"becomes": "show",
+"ru": {
+"title": "Танец с лентами",
+"ask": "В городе праздник, а лент для танца нет! Сделаешь и станцуешь?",
+"steps": [
+"Привяжите к палочке или карандашу длинную нитку или ленту",
+"Включите музыку",
+"Крутите ленты кругами, восьмёрками, волнами"
+],
+"tip": "Нет ленты – подойдёт шарф или полоска бумаги."
+},
+"en": {
+"title": "Ribbon dance",
+"ask": "It's a festival in town and there are no ribbons to dance with! Will you make some and dance?",
+"steps": [
+"Tie long yarn or ribbon to a stick or pencil",
+"Put on music",
+"Swirl in circles, figure eights, waves"
+],
+"tip": "No ribbon? A scarf or paper strip works."
+}
+},
+{
+"id": "pillow_course",
+"folk": "firefighter",
+"age": [
+2,
+6
+],
+"min": 15,
+"prep": 5,
+"mess": 0,
+"energy": 2,
+"place": [
+"home"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"body"
+],
+"becomes": "parade",
+"ru": {
+"title": "Полоса препятствий",
+"ask": "Я набираю новых пожарных. Пройдёшь полосу препятствий?",
+"steps": [
+"Разложите подушки, стулья, плед-туннель",
+"Покажите маршрут: перепрыгнуть, пролезть, пройти по линии",
+"Засекайте время и проходите ещё раз"
+],
+"tip": "Каждый раз меняйте один элемент."
+},
+"en": {
+"title": "Obstacle course",
+"ask": "I'm recruiting new firefighters. Can you get through the course?",
+"steps": [
+"Lay out pillows, chairs, a blanket tunnel",
+"Show the route: jump over, crawl under, walk the line",
+"Time it and go again"
+],
+"tip": "Change one obstacle each time."
+}
+},
+{
+"id": "floor_lava",
+"folk": "firefighter",
+"age": [
+3,
+6
+],
+"min": 10,
+"prep": 1,
+"mess": 0,
+"energy": 2,
+"place": [
+"home"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"body",
+"imagine"
+],
+"becomes": "show",
+"ru": {
+"title": "Пол – это лава!",
+"ask": "В городе извержение! Перебирайся на ту сторону, только не касайся пола!",
+"steps": [
+"Разложите подушки, книги, полотенца – это камни",
+"Скажите: «Пол – это лава!»",
+"Ребёнок переходит по «камням» на ту сторону"
+],
+"tip": "Расставьте камни так, чтобы приходилось тянуться и прыгать."
+},
+"en": {
+"title": "Floor is lava",
+"ask": "Eruption in town! Get across – just don't touch the floor!",
+"steps": [
+"Lay out pillows, books, towels as stepping stones",
+"Call out 'The floor is lava!'",
+"The child crosses on the 'stones'"
+],
+"tip": "Space them so they have to stretch and jump."
+}
+},
+{
+"id": "tape_balance",
+"folk": "firefighter",
+"age": [
+2,
+5
+],
+"min": 10,
+"prep": 2,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"tape"
+],
+"extra": [],
+"skills": [
+"body"
+],
+"becomes": "road",
+"ru": {
+"title": "Канат для пожарных",
+"ask": "Пожарные ходят по узким мостикам. Пройдёшь, не оступившись?",
+"steps": [
+"Наклейте на пол полоску скотча: прямую, потом зигзагом",
+"Пусть ребёнок пройдёт по ней, как по канату",
+"Усложняйте: спиной вперёд, на носочках, с книгой на голове"
+],
+"tip": "Можно командовать с дивана."
+},
+"en": {
+"title": "Tightrope",
+"ask": "Firefighters walk narrow bridges. Can you cross without slipping?",
+"steps": [
+"Tape a line on the floor: straight, then zigzag",
+"Let the child walk it like a tightrope",
+"Make it harder: backwards, on tiptoe, a book on their head"
+],
+"tip": "You can give orders from the sofa."
+}
+},
+{
+"id": "hopscotch",
+"folk": "firefighter",
+"age": [
+3,
+6
+],
+"min": 15,
+"prep": 2,
+"mess": 0,
+"energy": 2,
+"place": [
+"out"
+],
+"needs": [
+"chalk"
+],
+"extra": [],
+"skills": [
+"body",
+"count"
+],
+"becomes": "parade",
+"ru": {
+"title": "Классики",
+"ask": "Я расчертила площадь для тренировки. Попрыгаешь со мной?",
+"steps": [
+"Нарисуйте классики мелом и цифры",
+"Покажите, как прыгать на одной и двух ногах",
+"Бросайте камешек и прыгайте по очереди"
+],
+"tip": "Малышам – просто прыгать из клетки в клетку."
+},
+"en": {
+"title": "Hopscotch",
+"ask": "I've marked out the square for training. Will you hop with me?",
+"steps": [
+"Chalk a hopscotch grid with numbers",
+"Show hopping on one foot and two",
+"Toss a pebble and take turns"
+],
+"tip": "For toddlers: just jump square to square."
+}
+},
+{
+"id": "ball_basket",
+"folk": "firefighter",
+"age": [
+1,
+5
+],
+"min": 10,
+"prep": 1,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"body",
+"count"
+],
+"becomes": "show",
+"ru": {
+"title": "Попади в корзину",
+"ask": "Я тушу пожар мячиками-каплями! Поможешь попасть в цель?",
+"steps": [
+"Поставьте корзину или кастрюлю",
+"Скатайте носки в мячики",
+"Бросайте по очереди и считайте попадания, отходя всё дальше"
+],
+"tip": "Носки не разобьют ни вазу, ни телевизор."
+},
+"en": {
+"title": "Into the basket",
+"ask": "I put out fires with ball 'drops'! Will you help hit the target?",
+"steps": [
+"Set out a basket or pot",
+"Roll socks into balls",
+"Take turns throwing, counting hits, stepping further back"
+],
+"tip": "Socks won't break a vase or the TV."
+}
+},
+{
+"id": "animal_race",
+"folk": "firefighter",
+"age": [
+2,
+6
+],
+"min": 10,
+"prep": 0,
+"mess": 0,
+"energy": 2,
+"place": [
+"home",
+"out"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"body"
+],
+"becomes": "parade",
+"ru": {
+"title": "Гонки зверей",
+"ask": "Пожарные бегают на тренировке, как звери. Обгонишь меня?",
+"steps": [
+"Отметьте старт и финиш",
+"Бегите наперегонки: как зайцы, как крабы, как пингвины",
+"Пусть ребёнок выигрывает почаще"
+],
+"tip": "Кто устал – становится судьёй."
+},
+"en": {
+"title": "Animal races",
+"ask": "Firefighters run like animals in training. Can you beat me?",
+"steps": [
+"Mark a start and finish",
+"Race: like rabbits, like crabs, like penguins",
+"Let the child win often"
+],
+"tip": "Whoever's tired becomes the referee."
+}
+},
+{
+"id": "balloon_up",
+"folk": "firefighter",
+"age": [
+1,
+6
+],
+"min": 10,
+"prep": 1,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"body"
+],
+"becomes": "show",
+"ru": {
+"title": "Не урони шарик",
+"ask": "Над городом летит шарик! Если упадёт на крышу – лопнет. Удержишь в воздухе?",
+"steps": [
+"Надуйте воздушный шарик",
+"Подбрасывайте его руками, головой, коленками",
+"Считайте, сколько раз удалось не уронить"
+],
+"tip": "Лопнувший шарик уберите сразу – кусочки опасны для малышей."
+},
+"en": {
+"title": "Keep it up",
+"ask": "A balloon is floating over town! If it lands on a roof it'll pop. Can you keep it up?",
+"steps": [
+"Blow up a balloon",
+"Tap it up with hands, head, knees",
+"Count how many times before it drops"
+],
+"tip": "Clear up a popped balloon at once – bits are a choking risk."
+}
+},
+{
+"id": "toy_clinic",
+"folk": "doctor",
+"age": [
+2,
+6
+],
+"min": 15,
+"prep": 2,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [],
+"extra": [
+"tape"
+],
+"skills": [
+"speech",
+"imagine"
+],
+"becomes": "show",
+"ru": {
+"title": "Больница для игрушек",
+"ask": "У меня в приёмной очередь из игрушек! Примешь пациентов за меня?",
+"steps": [
+"Посадите игрушки в очередь",
+"Дайте ребёнку бинт, ложку-градусник, коробочку «лекарств»",
+"Пусть расспрашивает, что болит, и лечит"
+],
+"tip": "Пластырь из малярного скотча – самое любимое лечение."
+},
+"en": {
+"title": "Toy hospital",
+"ask": "There's a queue of toys in my waiting room! Will you see the patients for me?",
+"steps": [
+"Line the toys up",
+"Give the child a bandage, a spoon thermometer, a box of 'medicine'",
+"Let them ask what hurts and treat it"
+],
+"tip": "Masking-tape plasters are the favourite treatment."
+}
+},
+{
+"id": "shop_play",
+"folk": "doctor",
+"age": [
+3,
+6
+],
+"min": 20,
+"prep": 3,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [],
+"extra": [
+"buttons"
+],
+"skills": [
+"count",
+"speech",
+"imagine"
+],
+"becomes": "show",
+"ru": {
+"title": "Магазин",
+"ask": "Я открыла лавку, а продавца нет. Поработаешь?",
+"steps": [
+"Разложите на столе игрушки и продукты из холодильника",
+"Ребёнок – продавец, вы – покупатель",
+"Платите пуговицами или бумажками и считайте сдачу"
+],
+"tip": "Потом поменяйтесь: продавец может стать покупателем."
+},
+"en": {
+"title": "Shop",
+"ask": "I opened a shop and have no shopkeeper. Will you work there?",
+"steps": [
+"Lay out toys and food from the fridge",
+"The child sells, you buy",
+"Pay in buttons or paper money and count the change"
+],
+"tip": "Then swap roles."
+}
+},
+{
+"id": "phone_call",
+"folk": "doctor",
+"age": [
+2,
+6
+],
+"min": 10,
+"prep": 0,
+"mess": 0,
+"energy": 0,
+"place": [
+"home",
+"road"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"speech",
+"imagine"
+],
+"becomes": "letter",
+"ru": {
+"title": "Звонок в город",
+"ask": "Мне весь день звонят жители и рассказывают новости, а я на приёме. Ответишь на звонки?",
+"steps": [
+"Возьмите игрушечный телефон или кубик",
+"«Звоните» от жителей: Плюшка что-то испекла, Искра потеряла каску",
+"Пусть ребёнок отвечает и советует"
+],
+"tip": "Хорошо развивает речь, а вы можете лежать."
+},
+"en": {
+"title": "Calling town",
+"ask": "The townsfolk phone me with news all day while I see patients. Will you answer?",
+"steps": [
+"Use a toy phone or a block",
+"'Call' as the townsfolk: Bun baked something, Spark lost her helmet",
+"Let the child answer and advise"
+],
+"tip": "Great for speech, and you can lie down."
+}
+},
+{
+"id": "doll_bath",
+"folk": "doctor",
+"age": [
+1,
+4
+],
+"min": 15,
+"prep": 3,
+"mess": 2,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"basin",
+"sponge"
+],
+"extra": [],
+"skills": [
+"senses",
+"speech"
+],
+"becomes": "show",
+"ru": {
+"title": "Купаем куклу",
+"ask": "Кукла вернулась с прогулки вся грязная. Искупаешь?",
+"steps": [
+"Налейте в тазик тёплую воду",
+"Дайте куклу, губку, полотенце",
+"Пусть ребёнок моет и называет части тела"
+],
+"tip": "Играйте в ванной – меньше уборки."
+},
+"en": {
+"title": "Doll's bath",
+"ask": "The doll came back from a walk all muddy. Will you bath her?",
+"steps": [
+"Fill a basin with warm water",
+"Hand over the doll, a sponge, a towel",
+"Let the child wash her and name the body parts"
+],
+"tip": "Play in the bathroom – less mopping."
+}
+},
+{
+"id": "picnic",
+"folk": "doctor",
+"age": [
+2,
+6
+],
+"min": 15,
+"prep": 2,
+"mess": 0,
+"energy": 0,
+"place": [
+"home"
+],
+"needs": [],
+"extra": [
+"playdough"
+],
+"skills": [
+"speech",
+"imagine",
+"count"
+],
+"becomes": "cake",
+"ru": {
+"title": "Пикник для игрушек",
+"ask": "Жители устали работать. Устроим им пикник на ковре?",
+"steps": [
+"Расстелите плед или полотенце",
+"Рассадите игрушки",
+"Раздавайте «еду» каждому поровну и спрашивайте, кто что любит"
+],
+"tip": "Можно лежать на пледе – вы тоже на пикнике."
+},
+"en": {
+"title": "Toy picnic",
+"ask": "The townsfolk are tired of working. Shall we give them a picnic on the rug?",
+"steps": [
+"Spread a blanket or towel",
+"Seat the toys",
+"Share out 'food' equally and ask who likes what"
+],
+"tip": "Lie on the blanket – you're at the picnic too."
+}
+},
+{
+"id": "hairdresser",
+"folk": "doctor",
+"age": [
+3,
+6
+],
+"min": 15,
+"prep": 1,
+"mess": 0,
+"energy": 0,
+"place": [
+"home"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"speech",
+"hands",
+"imagine"
+],
+"becomes": "show",
+"ru": {
+"title": "Парикмахерская",
+"ask": "В городе открылась парикмахерская, а клиентов нет. Будешь мастером?",
+"steps": [
+"Сядьте – вы клиент",
+"Дайте расчёску, резинки, заколки",
+"Пусть ребёнок делает вам причёску и рассказывает, что делает"
+],
+"tip": "Ножницы только воображаемые."
+},
+"en": {
+"title": "Hairdresser",
+"ask": "A hairdresser opened in town but there are no customers. Will you be the stylist?",
+"steps": [
+"Sit down – you're the customer",
+"Hand over a comb, hair ties, clips",
+"Let the child do your hair and narrate"
+],
+"tip": "Imaginary scissors only."
+}
+},
+{
+"id": "box_car",
+"folk": "inventor",
+"age": [
+2,
+6
+],
+"min": 25,
+"prep": 5,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"box",
+"markers"
+],
+"extra": [
+"plates",
+"tape"
+],
+"skills": [
+"imagine",
+"hands"
+],
+"becomes": "machine",
+"ru": {
+"title": "Машина из коробки",
+"ask": "Я изобретаю автомобиль для великанов. Испытаешь?",
+"steps": [
+"Возьмите коробку, в которую влезет ребёнок",
+"Приклейте тарелки-колёса и нарисуйте фары",
+"Покатайте его по квартире, как на машине"
+],
+"tip": "Разрисовывать можно прямо внутри, сидя в «машине»."
+},
+"en": {
+"title": "Box car",
+"ask": "I'm inventing a car for giants. Will you test-drive it?",
+"steps": [
+"Take a box the child fits in",
+"Tape on plate wheels and draw headlights",
+"Push them round the flat like a car"
+],
+"tip": "They can decorate it sitting inside."
+}
+},
+{
+"id": "binoculars",
+"folk": "inventor",
+"age": [
+2,
+6
+],
+"min": 15,
+"prep": 3,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"rolls",
+"tape"
+],
+"extra": [
+"markers",
+"stickers"
+],
+"skills": [
+"hands",
+"imagine"
+],
+"becomes": "machine",
+"ru": {
+"title": "Бинокль",
+"ask": "Мне нужен бинокль, чтобы видеть далёкие уголки коврика. Сделаешь?",
+"steps": [
+"Скрепите две втулки скотчем",
+"Пусть ребёнок разрисует их и украсит",
+"Ищите через бинокль: что-то зелёное, кошку, окно"
+],
+"tip": "Привяжите нитку – бинокль можно носить на шее."
+},
+"en": {
+"title": "Binoculars",
+"ask": "I need binoculars to see the far corners of the rug. Will you make some?",
+"steps": [
+"Tape two rolls together",
+"Let the child decorate them",
+"Look through and spot: something green, the cat, a window"
+],
+"tip": "Add a string to wear it round the neck."
+}
+},
+{
+"id": "plate_mask",
+"folk": "inventor",
+"age": [
+3,
+6
+],
+"min": 20,
+"prep": 5,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"plates",
+"scissors",
+"markers"
+],
+"extra": [
+"glue_stick",
+"color_paper"
+],
+"skills": [
+"imagine",
+"hands"
+],
+"becomes": "show",
+"ru": {
+"title": "Маска из тарелки",
+"ask": "На карнавале все в масках, кроме тебя! Я придумал, из чего её сделать.",
+"steps": [
+"Вырежьте в тарелке дырки для глаз",
+"Пусть ребёнок превратит тарелку в зверя: нарисует, приклеит уши",
+"Прикрепите палочку или резинку"
+],
+"tip": "Сыграйте сценку от лица зверя."
+},
+"en": {
+"title": "Plate mask",
+"ask": "Everyone's masked at the carnival except you! I know what to make one from.",
+"steps": [
+"Cut eye holes in a plate",
+"Let the child turn it into an animal: draw, glue on ears",
+"Attach a stick or elastic"
+],
+"tip": "Act out a scene as the animal."
+}
+},
+{
+"id": "roll_marble_run",
+"folk": "inventor",
+"age": [
+4,
+6
+],
+"min": 25,
+"prep": 5,
+"mess": 0,
+"energy": 2,
+"place": [
+"home"
+],
+"needs": [
+"rolls",
+"tape"
+],
+"extra": [
+"box"
+],
+"skills": [
+"hands",
+"count",
+"imagine"
+],
+"becomes": "machine",
+"ru": {
+"title": "Горка для шарика",
+"ask": "Я строю машину, по которой бегают шарики. Поможешь?",
+"steps": [
+"Разрежьте втулки вдоль – получатся жёлобы",
+"Приклейте их скотчем к стене или коробке зигзагом",
+"Пускайте шарик или помпон сверху"
+],
+"tip": "Каждый раз что-нибудь меняйте и смотрите, что выйдет."
+},
+"en": {
+"title": "Marble run",
+"ask": "I'm building a machine for balls to run down. Will you help?",
+"steps": [
+"Cut rolls lengthways into chutes",
+"Tape them in a zigzag to a wall or box",
+"Drop a ball or pompom in at the top"
+],
+"tip": "Change something each time and see what happens."
+}
+},
+{
+"id": "box_house",
+"folk": "inventor",
+"age": [
+2,
+6
+],
+"min": 25,
+"prep": 5,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"box",
+"markers"
+],
+"extra": [
+"scissors"
+],
+"skills": [
+"imagine",
+"hands"
+],
+"becomes": "tower",
+"ru": {
+"title": "Домик великана",
+"ask": "Великан, у нас у всех есть дома, а у тебя? Давай я тебе построю!",
+"steps": [
+"Возьмите большую коробку",
+"Вырежьте окно и дверь",
+"Пусть ребёнок разрисует стены и заселится"
+],
+"tip": "В домик потом хорошо прятаться с книжкой."
+},
+"en": {
+"title": "Giant's house",
+"ask": "Giant, we all have houses – what about you? Let me build you one!",
+"steps": [
+"Take a big box",
+"Cut a window and a door",
+"Let the child decorate the walls and move in"
+],
+"tip": "Great for hiding in with a book later."
+}
+},
+{
+"id": "robot_box",
+"folk": "inventor",
+"age": [
+3,
+6
+],
+"min": 20,
+"prep": 3,
+"mess": 0,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"box",
+"rolls",
+"tape"
+],
+"extra": [
+"foil",
+"markers"
+],
+"skills": [
+"imagine",
+"hands"
+],
+"becomes": "machine",
+"ru": {
+"title": "Робот",
+"ask": "Я собираю робота-помощника, но не хватает деталей. Добавишь свои?",
+"steps": [
+"Дайте коробки, втулки, крышки, фольгу и скотч",
+"Собирайте робота вместе",
+"Придумайте, что он умеет, и поиграйте"
+],
+"tip": "Чем больше хлама, тем интереснее робот."
+},
+"en": {
+"title": "Robot",
+"ask": "I'm building a helper robot and I'm short of parts. Will you add yours?",
+"steps": [
+"Hand over boxes, rolls, lids, foil and tape",
+"Build the robot together",
+"Decide what it can do and play"
+],
+"tip": "The more junk, the better the robot."
+}
+},
+{
+"id": "fishing",
+"folk": "inventor",
+"age": [
+3,
+6
+],
+"min": 15,
+"prep": 10,
+"mess": 0,
+"energy": 0,
+"place": [
+"home"
+],
+"needs": [
+"cardboard",
+"scissors",
+"yarn"
+],
+"extra": [
+"markers"
+],
+"skills": [
+"hands",
+"count"
+],
+"becomes": "boat",
+"ru": {
+"title": "Магнитная рыбалка",
+"ask": "Я изобрёл удочку, которая ловит без червяков! Проверишь?",
+"steps": [
+"Вырежьте из картона рыбок и прицепите к каждой скрепку",
+"Привяжите к палочке нитку с магнитом или крючком из скрепки",
+"Ловите рыбок из «пруда» на полу и считайте улов"
+],
+"tip": "Нет магнита – крючок из разогнутой скрепки цепляет скрепки на рыбках."
+},
+"en": {
+"title": "Fishing game",
+"ask": "I invented a rod that catches fish without worms! Will you test it?",
+"steps": [
+"Cut fish from cardboard and clip a paper clip to each",
+"Tie string with a magnet or clip-hook to a stick",
+"Fish from a 'pond' on the floor and count your catch"
+],
+"tip": "No magnet? A bent paper-clip hook catches the clips."
+}
+},
+{
+"id": "float_sink",
+"folk": "sailor",
+"age": [
+2,
+6
+],
+"min": 15,
+"prep": 2,
+"mess": 2,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"basin"
+],
+"extra": [],
+"skills": [
+"senses",
+"count",
+"speech"
+],
+"becomes": "boat",
+"ru": {
+"title": "Тонет – не тонет",
+"ask": "Я выбираю, из чего строить новую лодку. Проверишь, что плавает?",
+"steps": [
+"Налейте воду в тазик",
+"Соберите ложку, пробку, камешек, губку, кубик",
+"Угадывайте сначала, потом проверяйте"
+],
+"tip": "Играйте в ванной или на клеёнке."
+},
+"en": {
+"title": "Sink or float",
+"ask": "I'm choosing what to build my new boat from. Will you test what floats?",
+"steps": [
+"Fill a basin with water",
+"Gather a spoon, a cork, a pebble, a sponge, a block",
+"Guess first, then test"
+],
+"tip": "Play in the bath or on an oilcloth."
+}
+},
+{
+"id": "foil_boat",
+"folk": "sailor",
+"age": [
+3,
+6
+],
+"min": 15,
+"prep": 2,
+"mess": 2,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"foil",
+"basin"
+],
+"extra": [],
+"skills": [
+"hands",
+"count"
+],
+"becomes": "boat",
+"ru": {
+"title": "Лодка из фольги",
+"ask": "Мне нужна лодка, которая выдержит груз. Сделаешь самую крепкую?",
+"steps": [
+"Сделайте из фольги лодочку",
+"Спустите на воду",
+"Кладите по одной монетке или макаронине – сколько выдержит?"
+],
+"tip": "Пусть сделает две разные лодки и сравнит."
+},
+"en": {
+"title": "Foil boat",
+"ask": "I need a boat that can carry cargo. Will you make the sturdiest one?",
+"steps": [
+"Shape a boat from foil",
+"Launch it",
+"Add coins or pasta one at a time – how many can it hold?"
+],
+"tip": "Make two different boats and compare."
+}
+},
+{
+"id": "bath_paint",
+"folk": "sailor",
+"age": [
+1,
+5
+],
+"min": 15,
+"prep": 2,
+"mess": 1,
+"energy": 0,
+"place": [
+"home"
+],
+"needs": [],
+"extra": [
+"finger_paint"
+],
+"skills": [
+"senses",
+"color"
+],
+"becomes": "mural",
+"ru": {
+"title": "Рисуем в ванной",
+"ask": "Я крашу лодки прямо на воде. Порисуешь на стенках ванной?",
+"steps": [
+"Смешайте пену для бритья или детский гель с каплей красителя",
+"Пусть ребёнок рисует на стенках ванной",
+"Смывайте душем – тоже весело"
+],
+"tip": "Вы можете сидеть на бортике и только смотреть."
+},
+"en": {
+"title": "Bath painting",
+"ask": "I paint boats right on the water. Will you paint the bath walls?",
+"steps": [
+"Mix shaving foam or kids' gel with a drop of colouring",
+"Let the child paint the bath walls",
+"Rinse with the shower – that's fun too"
+],
+"tip": "You can sit on the edge and just watch."
+}
+},
+{
+"id": "sponge_squeeze",
+"folk": "sailor",
+"age": [
+1,
+3
+],
+"min": 10,
+"prep": 2,
+"mess": 2,
+"energy": 0,
+"place": [
+"home"
+],
+"needs": [
+"sponge",
+"basin"
+],
+"extra": [],
+"skills": [
+"senses",
+"hands"
+],
+"becomes": "boat",
+"ru": {
+"title": "Перенеси воду губкой",
+"ask": "Наводнение в городе! Вычерпаешь воду губкой?",
+"steps": [
+"Поставьте две миски: одна с водой, другая пустая",
+"Покажите, как намочить губку и выжать над пустой",
+"Смотрите, как поднимается вода"
+],
+"tip": "Отличная игра для ладошек и пальцев."
+},
+"en": {
+"title": "Sponge squeeze",
+"ask": "Flood in town! Will you bail out the water with a sponge?",
+"steps": [
+"Set two bowls: one with water, one empty",
+"Show how to soak a sponge and squeeze it over the empty one",
+"Watch the water rise"
+],
+"tip": "Great for hands and fingers."
+}
+},
+{
+"id": "ice_paint",
+"folk": "sailor",
+"age": [
+2,
+6
+],
+"min": 15,
+"prep": 5,
+"mess": 2,
+"energy": 1,
+"place": [
+"home"
+],
+"needs": [
+"food_color",
+"paper"
+],
+"extra": [],
+"skills": [
+"color",
+"senses"
+],
+"becomes": "mural",
+"ru": {
+"title": "Рисуем льдом",
+"ask": "Я привёз с севера цветной лёд. Попробуешь им рисовать?",
+"steps": [
+"Накануне заморозьте воду с красителем в формочках для льда",
+"Дайте ребёнку кубик и лист бумаги",
+"Рисуйте, пока лёд тает"
+],
+"tip": "Наденьте старую футболку – краситель отстирывается не сразу."
+},
+"en": {
+"title": "Ice painting",
+"ask": "I brought coloured ice from the north. Will you paint with it?",
+"steps": [
+"The night before, freeze water with colouring in an ice tray",
+"Give the child a cube and a sheet of paper",
+"Paint while it melts"
+],
+"tip": "Wear an old T-shirt – colouring takes a while to wash out."
+}
+},
+{
+"id": "puddle_jump",
+"folk": "sailor",
+"age": [
+1,
+6
+],
+"min": 20,
+"prep": 0,
+"mess": 2,
+"energy": 2,
+"place": [
+"out"
+],
+"needs": [],
+"extra": [],
+"skills": [
+"body",
+"senses"
+],
+"becomes": "boat",
+"ru": {
+"title": "Прыжки по лужам",
+"ask": "Я меряю глубину луж. Поможешь? Нужно прыгнуть в каждую!",
+"steps": [
+"Наденьте сапоги",
+"Ищите лужи и прыгайте: маленькая, большая, самая брызгучая",
+"Бросайте камешки и смотрите на круги"
+],
+"tip": "Сменная одежда в пакете – и никаких переживаний."
+},
+"en": {
+"title": "Puddle jumping",
+"ask": "I'm measuring puddle depths. Will you help? You have to jump in every one!",
+"steps": [
+"Put on wellies",
+"Hunt for puddles and jump: small, big, splashiest",
+"Throw pebbles and watch the rings"
+],
+"tip": "Spare clothes in a bag and no worries."
+}
+}
+]
